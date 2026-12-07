@@ -3,8 +3,7 @@
 /* Chi Vo, Hannah Retamero, Lindsey Long                                */
 /* Research Question:                                                   */
 /* Does having an annual wellness visit increase the likelihood that    */
-/* a patods text="
-Data Management Interpretation:ient is up-to-date on breast cancer screening after accounting  */
+/* a patient is up-to-date on breast cancer screening after accounting  */
 /* for age, insurance type, and whether the patient lives in a rural    */
 /* or urban area?                                                       */
 /************************************************************************/
