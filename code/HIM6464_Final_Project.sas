@@ -923,7 +923,11 @@ Based on our findings, we recommend that the
 organization strengthen preventive care outreach,
 incorporate breast cancer screening assessments
 into annual wellness visits, and expand patient
-navigation services for rural populations.
+navigation services for rural populations. According to the reading, 
+research has also shown that rural patients face barriers such 
+as limited access to healthcare providers, transportation 
+challenges, and longer travel distances, which can negatively 
+affect breast cancer outcomes (Sprague et al., 2021).
 ";
 
 ods text="
@@ -942,7 +946,14 @@ follow-up after abnormal findings.
 ";
 
 ods text="
-Overall, our recommendations focus on improving
+By implementing these improvements and monitoring 
+screening and follow-up rates over the next year, 
+the organization can evaluate their effectiveness 
+and make adjustments as needed. Investing in these 
+initiatives would support earlier detection, improve 
+care coordination, reduce healthcare disparities, 
+and strengthen the overall quality and safety of 
+patient care. Overall, our recommendations focus on improving
 screening participation while also strengthening
 the accuracy of healthcare data and protecting
 patient safety.
