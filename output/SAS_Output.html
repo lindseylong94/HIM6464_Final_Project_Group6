@@ -1,0 +1,1633 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.0 Transitional//EN">
+<HTML><HEAD><META content="IE=5.0000" http-equiv="X-UA-Compatible">
+<TITLE>SAS Output</TITLE>
+<META name=GENERATOR content="MSHTML 11.00.10570.1001">
+<META content="text/html; charset=windows-1252" http-equiv=Content-type>
+<STYLE type=text/css>.accessiblecaption {
+	FONT-SIZE: x-small; FONT-FAMILY: Arial, 'Albany AMT', Helvetica, Helv; FONT-WEIGHT: bold; COLOR: #112277; FONT-STYLE: normal; BACKGROUND-COLOR: #fafbfe
+}
+.activelink {
+	COLOR: #800080
+}
+.aftercaption {
+	FONT-SIZE: x-small; FONT-FAMILY: Arial, 'Albany AMT', Helvetica, Helv; FONT-WEIGHT: bold; COLOR: #112277; FONT-STYLE: normal; PADDING-TOP: 4pt; BORDER-SPACING: 0px; BACKGROUND-COLOR: #fafbfe
+}
+.batch {
+	FONT-SIZE: x-small; BORDER-TOP: #c1c1c1 1px solid; FONT-FAMILY: 'SAS Monospace', 'Courier New', Courier, monospace; BORDER-RIGHT: #c1c1c1 1px solid; BORDER-COLLAPSE: separate; BORDER-BOTTOM: #c1c1c1 1px solid; FONT-WEIGHT: normal; COLOR: #000000; PADDING-BOTTOM: 7px; FONT-STYLE: normal; PADDING-TOP: 7px; PADDING-LEFT: 7px; BORDER-SPACING: 1px; BORDER-LEFT: #c1c1c1 1px solid; PADDING-RIGHT: 7px; BACKGROUND-COLOR: #fafbfe
+}
+.beforecaption {
+	FONT-SIZE: x-small; FONT-FAMILY: Arial, 'Albany AMT', Helvetica, Helv; FONT-WEIGHT: bold; COLOR: #112277; FONT-STYLE: normal; BORDER-SPACING: 0px; BACKGROUND-COLOR: #fafbfe
+}
+.body {
+	FONT-SIZE: x-small; FONT-FAMILY: Arial, 'Albany AMT', Helvetica, Helv; FONT-WEIGHT: normal; COLOR: #000000; FONT-STYLE: normal; MARGIN-LEFT: 8px; BACKGROUND-COLOR: #fafbfe; MARGIN-RIGHT: 8px
+}
+.bodydate {
+	FONT-SIZE: x-small; FONT-FAMILY: Arial, 'Albany AMT', Helvetica, Helv; WIDTH: 100%; VERTICAL-ALIGN: top; FONT-WEIGHT: normal; COLOR: #000000; FONT-STYLE: normal; TEXT-ALIGN: right; BORDER-SPACING: 0px; BACKGROUND-COLOR: #fafbfe
+}
+.bycontentfolder {
+	LIST-STYLE-TYPE: none; FONT-SIZE: x-small; FONT-FAMILY: Arial, 'Albany AMT', Helvetica, Helv; FONT-WEIGHT: normal; COLOR: #000000; FONT-STYLE: normal; MARGIN-LEFT: 6pt
+}
+.byline {
+	FONT-SIZE: x-small; FONT-FAMILY: Arial, 'Albany AMT', Helvetica, Helv; FONT-WEIGHT: bold; COLOR: #112277; FONT-STYLE: normal; BORDER-SPACING: 0px; BACKGROUND-COLOR: #fafbfe
+}
+.bylinecontainer {
+	FONT-SIZE: x-small; BORDER-TOP: #000000 0px solid; FONT-FAMILY: Arial, 'Albany AMT', Helvetica, Helv; BORDER-RIGHT: #000000 0px solid; WIDTH: 100%; BORDER-BOTTOM: #000000 0px solid; FONT-WEIGHT: normal; COLOR: #000000; FONT-STYLE: normal; BORDER-SPACING: 1px; BORDER-LEFT: #000000 0px solid; BACKGROUND-COLOR: #fafbfe
+}
+.caption {
+	FONT-SIZE: x-small; FONT-FAMILY: Arial, 'Albany AMT', Helvetica, Helv; FONT-WEIGHT: bold; COLOR: #112277; FONT-STYLE: normal; BORDER-SPACING: 0px; BACKGROUND-COLOR: #fafbfe
+}
+.cell {
+	FONT-SIZE: x-small; FONT-FAMILY: Arial, 'Albany AMT', Helvetica, Helv; FONT-WEIGHT: normal; COLOR: #000000; FONT-STYLE: normal; BACKGROUND-COLOR: #fafbfe
+}
+.container {
+	FONT-SIZE: x-small; FONT-FAMILY: Arial, 'Albany AMT', Helvetica, Helv; FONT-WEIGHT: normal; COLOR: #000000; FONT-STYLE: normal; BACKGROUND-COLOR: #fafbfe
+}
+.contentfolder {
+	LIST-STYLE-TYPE: none; FONT-SIZE: x-small; FONT-FAMILY: Arial, 'Albany AMT', Helvetica, Helv; FONT-WEIGHT: normal; COLOR: #000000; FONT-STYLE: normal; MARGIN-LEFT: 6pt
+}
+.contentitem {
+	LIST-STYLE-TYPE: none; FONT-SIZE: x-small; FONT-FAMILY: Arial, 'Albany AMT', Helvetica, Helv; FONT-WEIGHT: normal; COLOR: #000000; FONT-STYLE: normal; MARGIN-LEFT: 6pt
+}
+.contentproclabel {
+	FONT-SIZE: x-small; FONT-FAMILY: Arial, 'Albany AMT', Helvetica, Helv; FONT-WEIGHT: bold; COLOR: #112277; FONT-STYLE: normal; BACKGROUND-COLOR: #fafbfe
+}
+.contentprocname {
+	FONT-SIZE: x-small; FONT-FAMILY: Arial, 'Albany AMT', Helvetica, Helv; FONT-WEIGHT: bold; COLOR: #112277; FONT-STYLE: normal; BACKGROUND-COLOR: #fafbfe
+}
+.contents {
+	LIST-STYLE-TYPE: decimal; FONT-SIZE: x-small; FONT-FAMILY: Arial, 'Albany AMT', Helvetica, Helv; FONT-WEIGHT: normal; COLOR: #000000; FONT-STYLE: normal; MARGIN-LEFT: 8px; BACKGROUND-COLOR: #fafbfe; MARGIN-RIGHT: 8px
+}
+.contentsdate {
+	FONT-SIZE: x-small; FONT-FAMILY: Arial, 'Albany AMT', Helvetica, Helv; WIDTH: 100%; FONT-WEIGHT: normal; COLOR: #000000; FONT-STYLE: normal; BACKGROUND-COLOR: #fafbfe
+}
+.contenttitle {
+	FONT-SIZE: x-small; FONT-FAMILY: Arial, 'Albany AMT', Helvetica, Helv; FONT-WEIGHT: bold; COLOR: #112277; FONT-STYLE: italic; BACKGROUND-COLOR: #fafbfe
+}
+.continued {
+	FONT-SIZE: x-small; FONT-FAMILY: Arial, 'Albany AMT', Helvetica, Helv; WIDTH: 100%; FONT-WEIGHT: bold; COLOR: #112277; FONT-STYLE: normal; BORDER-SPACING: 0px; BACKGROUND-COLOR: #fafbfe
+}
+.data {
+	FONT-SIZE: x-small; BORDER-TOP: #c1c1c1 0px solid; FONT-FAMILY: Arial, 'Albany AMT', Helvetica, Helv; BORDER-RIGHT: #c1c1c1 1px solid; BORDER-BOTTOM: #c1c1c1 1px solid; FONT-WEIGHT: normal; FONT-STYLE: normal; BORDER-LEFT: #c1c1c1 0px solid; BACKGROUND-COLOR: #ffffff
+}
+.dataemphasis {
+	FONT-SIZE: x-small; BORDER-TOP: #c1c1c1 0px solid; FONT-FAMILY: Arial, 'Albany AMT', Helvetica, Helv; BORDER-RIGHT: #c1c1c1 1px solid; BORDER-BOTTOM: #c1c1c1 1px solid; FONT-WEIGHT: normal; FONT-STYLE: normal; BORDER-LEFT: #c1c1c1 0px solid; BACKGROUND-COLOR: #ffffff
+}
+.dataemphasisfixed {
+	FONT-SIZE: x-small; BORDER-TOP: #c1c1c1 0px solid; FONT-FAMILY: 'Courier New', Courier, monospace; BORDER-RIGHT: #c1c1c1 1px solid; BORDER-BOTTOM: #c1c1c1 1px solid; FONT-WEIGHT: normal; FONT-STYLE: italic; BORDER-LEFT: #c1c1c1 0px solid; BACKGROUND-COLOR: #ffffff
+}
+.dataempty {
+	FONT-SIZE: x-small; BORDER-TOP: #c1c1c1 0px solid; FONT-FAMILY: Arial, 'Albany AMT', Helvetica, Helv; BORDER-RIGHT: #c1c1c1 1px solid; BORDER-BOTTOM: #c1c1c1 1px solid; FONT-WEIGHT: normal; FONT-STYLE: normal; BORDER-LEFT: #c1c1c1 0px solid; BACKGROUND-COLOR: #ffffff
+}
+.datafixed {
+	FONT-SIZE: x-small; BORDER-TOP: #c1c1c1 0px solid; FONT-FAMILY: 'Courier New', Courier; BORDER-RIGHT: #c1c1c1 1px solid; BORDER-BOTTOM: #c1c1c1 1px solid; FONT-WEIGHT: normal; FONT-STYLE: normal; BORDER-LEFT: #c1c1c1 0px solid; BACKGROUND-COLOR: #ffffff
+}
+.datastrong {
+	FONT-SIZE: x-small; BORDER-TOP: #c1c1c1 0px solid; FONT-FAMILY: Arial, 'Albany AMT', Helvetica, Helv; BORDER-RIGHT: #c1c1c1 1px solid; BORDER-BOTTOM: #c1c1c1 1px solid; FONT-WEIGHT: bold; COLOR: #000000; FONT-STYLE: normal; BORDER-LEFT: #c1c1c1 0px solid; BACKGROUND-COLOR: #ffffff
+}
+.datastrongfixed {
+	FONT-SIZE: x-small; BORDER-TOP: #c1c1c1 0px solid; FONT-FAMILY: 'Courier New', Courier, monospace; BORDER-RIGHT: #c1c1c1 1px solid; BORDER-BOTTOM: #c1c1c1 1px solid; FONT-WEIGHT: bold; COLOR: #000000; FONT-STYLE: normal; BORDER-LEFT: #c1c1c1 0px solid; BACKGROUND-COLOR: #ffffff
+}
+.date {
+	FONT-SIZE: x-small; FONT-FAMILY: Arial, 'Albany AMT', Helvetica, Helv; WIDTH: 100%; FONT-WEIGHT: normal; COLOR: #000000; FONT-STYLE: normal; BACKGROUND-COLOR: #fafbfe
+}
+.document {
+	FONT-SIZE: x-small; FONT-FAMILY: Arial, 'Albany AMT', Helvetica, Helv; FONT-WEIGHT: normal; COLOR: #000000; FONT-STYLE: normal; BACKGROUND-COLOR: #fafbfe
+}
+A:link {
+	COLOR: #0000ff
+}
+A:visited {
+	COLOR: #800080
+}
+A:active {
+	COLOR: #800080
+}
+.errorbanner {
+	FONT-SIZE: x-small; FONT-FAMILY: Arial, 'Albany AMT', Helvetica, Helv; FONT-WEIGHT: bold; COLOR: #112277; FONT-STYLE: normal; BACKGROUND-COLOR: #fafbfe
+}
+.errorcontent {
+	FONT-SIZE: x-small; FONT-FAMILY: Arial, 'Albany AMT', Helvetica, Helv; FONT-WEIGHT: normal; COLOR: #112277; FONT-STYLE: normal; BACKGROUND-COLOR: #fafbfe
+}
+.errorcontentfixed {
+	FONT-SIZE: x-small; FONT-FAMILY: 'Courier New', Courier; FONT-WEIGHT: normal; COLOR: #112277; FONT-STYLE: normal; BACKGROUND-COLOR: #fafbfe
+}
+.extendedpage {
+	FONT-SIZE: x-small; BORDER-TOP: #000000 1pt solid; FONT-FAMILY: Arial, 'Albany AMT', Helvetica, Helv; BORDER-RIGHT: #000000 1pt solid; BORDER-BOTTOM: #000000 1pt solid; FONT-WEIGHT: normal; COLOR: #112277; FONT-STYLE: italic; TEXT-ALIGN: center; BORDER-LEFT: #000000 1pt solid; BACKGROUND-COLOR: #fafbfe
+}
+.fatalbanner {
+	FONT-SIZE: x-small; FONT-FAMILY: Arial, 'Albany AMT', Helvetica, Helv; FONT-WEIGHT: bold; COLOR: #112277; FONT-STYLE: normal; BACKGROUND-COLOR: #fafbfe
+}
+.fatalcontent {
+	FONT-SIZE: x-small; FONT-FAMILY: Arial, 'Albany AMT', Helvetica, Helv; FONT-WEIGHT: normal; COLOR: #112277; FONT-STYLE: normal; BACKGROUND-COLOR: #fafbfe
+}
+.fatalcontentfixed {
+	FONT-SIZE: x-small; FONT-FAMILY: 'Courier New', Courier; FONT-WEIGHT: normal; COLOR: #112277; FONT-STYLE: normal; BACKGROUND-COLOR: #fafbfe
+}
+.folderaction {
+	LIST-STYLE-TYPE: none; FONT-SIZE: x-small; FONT-FAMILY: Arial, 'Albany AMT', Helvetica, Helv; FONT-WEIGHT: normal; COLOR: #000000; FONT-STYLE: normal; MARGIN-LEFT: 6pt
+}
+.footer {
+	FONT-SIZE: x-small; BORDER-TOP: #b0b7bb 0px solid; FONT-FAMILY: Arial, 'Albany AMT', Helvetica, Helv; BORDER-RIGHT: #b0b7bb 1px solid; BORDER-BOTTOM: #b0b7bb 1px solid; FONT-WEIGHT: bold; COLOR: #112277; FONT-STYLE: normal; BORDER-LEFT: #b0b7bb 0px solid; BACKGROUND-COLOR: #edf2f9
+}
+.footeremphasis {
+	FONT-SIZE: x-small; BORDER-TOP: #b0b7bb 0px solid; FONT-FAMILY: Arial, 'Albany AMT', Helvetica, Helv; BORDER-RIGHT: #b0b7bb 1px solid; BORDER-BOTTOM: #b0b7bb 1px solid; FONT-WEIGHT: normal; COLOR: #112277; FONT-STYLE: italic; BORDER-LEFT: #b0b7bb 0px solid; BACKGROUND-COLOR: #edf2f9
+}
+.footeremphasisfixed {
+	FONT-SIZE: x-small; BORDER-TOP: #b0b7bb 0px solid; FONT-FAMILY: 'Courier New', Courier, monospace; BORDER-RIGHT: #b0b7bb 1px solid; BORDER-BOTTOM: #b0b7bb 1px solid; FONT-WEIGHT: normal; COLOR: #112277; FONT-STYLE: italic; BORDER-LEFT: #b0b7bb 0px solid; BACKGROUND-COLOR: #edf2f9
+}
+.footerempty {
+	FONT-SIZE: x-small; BORDER-TOP: #b0b7bb 0px solid; FONT-FAMILY: Arial, 'Albany AMT', Helvetica, Helv; BORDER-RIGHT: #b0b7bb 1px solid; BORDER-BOTTOM: #b0b7bb 1px solid; FONT-WEIGHT: bold; COLOR: #112277; FONT-STYLE: normal; BORDER-LEFT: #b0b7bb 0px solid; BACKGROUND-COLOR: #edf2f9
+}
+.footerfixed {
+	FONT-SIZE: x-small; BORDER-TOP: #b0b7bb 0px solid; FONT-FAMILY: 'Courier New', Courier; BORDER-RIGHT: #b0b7bb 1px solid; BORDER-BOTTOM: #b0b7bb 1px solid; FONT-WEIGHT: normal; COLOR: #112277; FONT-STYLE: normal; BORDER-LEFT: #b0b7bb 0px solid; BACKGROUND-COLOR: #edf2f9
+}
+.footerstrong {
+	FONT-SIZE: x-small; BORDER-TOP: #b0b7bb 0px solid; FONT-FAMILY: Arial, 'Albany AMT', Helvetica, Helv; BORDER-RIGHT: #b0b7bb 1px solid; BORDER-BOTTOM: #b0b7bb 1px solid; FONT-WEIGHT: bold; COLOR: #112277; FONT-STYLE: normal; BORDER-LEFT: #b0b7bb 0px solid; BACKGROUND-COLOR: #edf2f9
+}
+.footerstrongfixed {
+	FONT-SIZE: x-small; BORDER-TOP: #b0b7bb 0px solid; FONT-FAMILY: 'Courier New', Courier, monospace; BORDER-RIGHT: #b0b7bb 1px solid; BORDER-BOTTOM: #b0b7bb 1px solid; FONT-WEIGHT: bold; COLOR: #112277; FONT-STYLE: normal; BORDER-LEFT: #b0b7bb 0px solid; BACKGROUND-COLOR: #edf2f9
+}
+.frame {
+	FONT-SIZE: x-small; FONT-FAMILY: Arial, 'Albany AMT', Helvetica, Helv; FONT-WEIGHT: normal; COLOR: #000000; FONT-STYLE: normal; BACKGROUND-COLOR: #fafbfe
+}
+.graph {
+	FONT-SIZE: x-small; BORDER-TOP: #c1c1c1 1px solid; FONT-FAMILY: Arial, 'Albany AMT', Helvetica, Helv; BORDER-RIGHT: #c1c1c1 1px solid; BORDER-COLLAPSE: separate; BORDER-BOTTOM: #c1c1c1 1px solid; FONT-WEIGHT: normal; COLOR: #000000; FONT-STYLE: normal; BORDER-SPACING: 1px; BORDER-LEFT: #c1c1c1 1px solid; BACKGROUND-COLOR: #fafbfe
+}
+.header {
+	FONT-SIZE: x-small; BORDER-TOP: #b0b7bb 0px solid; FONT-FAMILY: Arial, 'Albany AMT', Helvetica, Helv; BORDER-RIGHT: #b0b7bb 1px solid; BORDER-BOTTOM: #b0b7bb 1px solid; FONT-WEIGHT: bold; COLOR: #112277; FONT-STYLE: normal; BORDER-LEFT: #b0b7bb 0px solid; BACKGROUND-COLOR: #edf2f9
+}
+.headeremphasis {
+	FONT-SIZE: x-small; BORDER-TOP: #b0b7bb 0px solid; FONT-FAMILY: Arial, 'Albany AMT', Helvetica, Helv; BORDER-RIGHT: #b0b7bb 1px solid; BORDER-BOTTOM: #b0b7bb 1px solid; FONT-WEIGHT: normal; COLOR: #000000; FONT-STYLE: italic; BORDER-LEFT: #b0b7bb 0px solid; BACKGROUND-COLOR: #d8dbd3
+}
+.headeremphasisfixed {
+	FONT-SIZE: x-small; BORDER-TOP: #b0b7bb 0px solid; FONT-FAMILY: 'Courier New', Courier, monospace; BORDER-RIGHT: #b0b7bb 1px solid; BORDER-BOTTOM: #b0b7bb 1px solid; FONT-WEIGHT: normal; COLOR: #000000; FONT-STYLE: italic; BORDER-LEFT: #b0b7bb 0px solid; BACKGROUND-COLOR: #d8dbd3
+}
+.headerempty {
+	FONT-SIZE: x-small; BORDER-TOP: #b0b7bb 0px solid; FONT-FAMILY: Arial, 'Albany AMT', Helvetica, Helv; BORDER-RIGHT: #b0b7bb 1px solid; BORDER-BOTTOM: #b0b7bb 1px solid; FONT-WEIGHT: bold; COLOR: #112277; FONT-STYLE: normal; BORDER-LEFT: #b0b7bb 0px solid; BACKGROUND-COLOR: #edf2f9
+}
+.headerfixed {
+	FONT-SIZE: x-small; BORDER-TOP: #b0b7bb 0px solid; FONT-FAMILY: 'Courier New', Courier; BORDER-RIGHT: #b0b7bb 1px solid; BORDER-BOTTOM: #b0b7bb 1px solid; FONT-WEIGHT: normal; COLOR: #112277; FONT-STYLE: normal; BORDER-LEFT: #b0b7bb 0px solid; BACKGROUND-COLOR: #edf2f9
+}
+.headersandfooters {
+	FONT-SIZE: x-small; FONT-FAMILY: Arial, 'Albany AMT', Helvetica, Helv; FONT-WEIGHT: bold; COLOR: #000000; FONT-STYLE: normal; BACKGROUND-COLOR: #edf2f9
+}
+.headerstrong {
+	FONT-SIZE: x-small; BORDER-TOP: #b0b7bb 0px solid; FONT-FAMILY: Arial, 'Albany AMT', Helvetica, Helv; BORDER-RIGHT: #b0b7bb 1px solid; BORDER-BOTTOM: #b0b7bb 1px solid; FONT-WEIGHT: bold; COLOR: #000000; FONT-STYLE: normal; BORDER-LEFT: #b0b7bb 0px solid; BACKGROUND-COLOR: #d8dbd3
+}
+.headerstrongfixed {
+	FONT-SIZE: x-small; BORDER-TOP: #b0b7bb 0px solid; FONT-FAMILY: 'Courier New', Courier, monospace; BORDER-RIGHT: #b0b7bb 1px solid; BORDER-BOTTOM: #b0b7bb 1px solid; FONT-WEIGHT: bold; COLOR: #000000; FONT-STYLE: normal; BORDER-LEFT: #b0b7bb 0px solid; BACKGROUND-COLOR: #d8dbd3
+}
+.heading1 {
+	FONT-FAMILY: Arial, Helvetica, sans-serif
+}
+.heading2 {
+	FONT-FAMILY: Arial, Helvetica, sans-serif
+}
+.heading3 {
+	FONT-FAMILY: Arial, Helvetica, sans-serif
+}
+.heading4 {
+	FONT-FAMILY: Arial, Helvetica, sans-serif
+}
+.heading5 {
+	FONT-FAMILY: Arial, Helvetica, sans-serif
+}
+.heading6 {
+	FONT-FAMILY: Arial, Helvetica, sans-serif
+}
+.index {
+	FONT-SIZE: x-small; FONT-FAMILY: Arial, 'Albany AMT', Helvetica, Helv; FONT-WEIGHT: normal; COLOR: #000000; FONT-STYLE: normal; BACKGROUND-COLOR: #fafbfe
+}
+.indexaction {
+	LIST-STYLE-TYPE: none; FONT-SIZE: x-small; FONT-FAMILY: Arial, 'Albany AMT', Helvetica, Helv; FONT-WEIGHT: normal; COLOR: #000000; FONT-STYLE: normal; MARGIN-LEFT: 6pt
+}
+.indexitem {
+	LIST-STYLE-TYPE: none; FONT-SIZE: x-small; FONT-FAMILY: Arial, 'Albany AMT', Helvetica, Helv; FONT-WEIGHT: normal; COLOR: #000000; FONT-STYLE: normal; MARGIN-LEFT: 6pt
+}
+.indexprocname {
+	FONT-SIZE: x-small; FONT-FAMILY: Arial, 'Albany AMT', Helvetica, Helv; FONT-WEIGHT: bold; COLOR: #112277; FONT-STYLE: normal; BACKGROUND-COLOR: #fafbfe
+}
+.indextitle {
+	FONT-SIZE: x-small; FONT-FAMILY: Arial, 'Albany AMT', Helvetica, Helv; FONT-WEIGHT: bold; COLOR: #112277; FONT-STYLE: italic; BACKGROUND-COLOR: #fafbfe
+}
+.layoutcontainer {
+	BORDER-TOP: #000000 0px solid; BORDER-RIGHT: #000000 0px solid; BORDER-BOTTOM: #000000 0px solid; BORDER-SPACING: 30px; BORDER-LEFT: #000000 0px solid
+}
+.layoutregion {
+	BORDER-TOP: #000000 0px solid; BORDER-RIGHT: #000000 0px solid; BORDER-BOTTOM: #000000 0px solid; BORDER-SPACING: 30px; BORDER-LEFT: #000000 0px solid
+}
+.linecontent {
+	FONT-SIZE: x-small; BORDER-TOP: #c1c1c1 0px solid; FONT-FAMILY: Arial, 'Albany AMT', Helvetica, Helv; BORDER-RIGHT: #c1c1c1 1px solid; BORDER-BOTTOM: #c1c1c1 1px solid; FONT-WEIGHT: normal; COLOR: #112277; FONT-STYLE: normal; BORDER-LEFT: #c1c1c1 0px solid; BACKGROUND-COLOR: #fafbfe
+}
+.link {
+	COLOR: #0000ff
+}
+.list {
+	LIST-STYLE-TYPE: disc; FONT-SIZE: x-small; FONT-FAMILY: Arial, 'Albany AMT', Helvetica, Helv; FONT-WEIGHT: normal; COLOR: #000000; FONT-STYLE: normal; BACKGROUND-COLOR: #fafbfe
+}
+.list10 {
+	LIST-STYLE-TYPE: square; FONT-SIZE: x-small; FONT-FAMILY: Arial, 'Albany AMT', Helvetica, Helv; FONT-WEIGHT: normal; COLOR: #000000; FONT-STYLE: normal; BACKGROUND-COLOR: #fafbfe
+}
+.list2 {
+	LIST-STYLE-TYPE: circle; FONT-SIZE: x-small; FONT-FAMILY: Arial, 'Albany AMT', Helvetica, Helv; FONT-WEIGHT: normal; COLOR: #000000; FONT-STYLE: normal; BACKGROUND-COLOR: #fafbfe
+}
+.list3 {
+	LIST-STYLE-TYPE: square; FONT-SIZE: x-small; FONT-FAMILY: Arial, 'Albany AMT', Helvetica, Helv; FONT-WEIGHT: normal; COLOR: #000000; FONT-STYLE: normal; BACKGROUND-COLOR: #fafbfe
+}
+.list4 {
+	LIST-STYLE-TYPE: square; FONT-SIZE: x-small; FONT-FAMILY: Arial, 'Albany AMT', Helvetica, Helv; FONT-WEIGHT: normal; COLOR: #000000; FONT-STYLE: normal; BACKGROUND-COLOR: #fafbfe
+}
+.list5 {
+	LIST-STYLE-TYPE: square; FONT-SIZE: x-small; FONT-FAMILY: Arial, 'Albany AMT', Helvetica, Helv; FONT-WEIGHT: normal; COLOR: #000000; FONT-STYLE: normal; BACKGROUND-COLOR: #fafbfe
+}
+.list6 {
+	LIST-STYLE-TYPE: square; FONT-SIZE: x-small; FONT-FAMILY: Arial, 'Albany AMT', Helvetica, Helv; FONT-WEIGHT: normal; COLOR: #000000; FONT-STYLE: normal; BACKGROUND-COLOR: #fafbfe
+}
+.list7 {
+	LIST-STYLE-TYPE: square; FONT-SIZE: x-small; FONT-FAMILY: Arial, 'Albany AMT', Helvetica, Helv; FONT-WEIGHT: normal; COLOR: #000000; FONT-STYLE: normal; BACKGROUND-COLOR: #fafbfe
+}
+.list8 {
+	LIST-STYLE-TYPE: square; FONT-SIZE: x-small; FONT-FAMILY: Arial, 'Albany AMT', Helvetica, Helv; FONT-WEIGHT: normal; COLOR: #000000; FONT-STYLE: normal; BACKGROUND-COLOR: #fafbfe
+}
+.list9 {
+	LIST-STYLE-TYPE: square; FONT-SIZE: x-small; FONT-FAMILY: Arial, 'Albany AMT', Helvetica, Helv; FONT-WEIGHT: normal; COLOR: #000000; FONT-STYLE: normal; BACKGROUND-COLOR: #fafbfe
+}
+.listitem {
+	LIST-STYLE-TYPE: disc; FONT-SIZE: x-small; FONT-FAMILY: Arial, 'Albany AMT', Helvetica, Helv; FONT-WEIGHT: normal; COLOR: #000000; FONT-STYLE: normal; BACKGROUND-COLOR: #fafbfe
+}
+.listitem10 {
+	LIST-STYLE-TYPE: square; FONT-SIZE: x-small; FONT-FAMILY: Arial, 'Albany AMT', Helvetica, Helv; FONT-WEIGHT: normal; COLOR: #000000; FONT-STYLE: normal; BACKGROUND-COLOR: #fafbfe
+}
+.listitem2 {
+	LIST-STYLE-TYPE: circle; FONT-SIZE: x-small; FONT-FAMILY: Arial, 'Albany AMT', Helvetica, Helv; FONT-WEIGHT: normal; COLOR: #000000; FONT-STYLE: normal; BACKGROUND-COLOR: #fafbfe
+}
+.listitem3 {
+	LIST-STYLE-TYPE: square; FONT-SIZE: x-small; FONT-FAMILY: Arial, 'Albany AMT', Helvetica, Helv; FONT-WEIGHT: normal; COLOR: #000000; FONT-STYLE: normal; BACKGROUND-COLOR: #fafbfe
+}
+.listitem4 {
+	LIST-STYLE-TYPE: square; FONT-SIZE: x-small; FONT-FAMILY: Arial, 'Albany AMT', Helvetica, Helv; FONT-WEIGHT: normal; COLOR: #000000; FONT-STYLE: normal; BACKGROUND-COLOR: #fafbfe
+}
+.listitem5 {
+	LIST-STYLE-TYPE: square; FONT-SIZE: x-small; FONT-FAMILY: Arial, 'Albany AMT', Helvetica, Helv; FONT-WEIGHT: normal; COLOR: #000000; FONT-STYLE: normal; BACKGROUND-COLOR: #fafbfe
+}
+.listitem6 {
+	LIST-STYLE-TYPE: square; FONT-SIZE: x-small; FONT-FAMILY: Arial, 'Albany AMT', Helvetica, Helv; FONT-WEIGHT: normal; COLOR: #000000; FONT-STYLE: normal; BACKGROUND-COLOR: #fafbfe
+}
+.listitem7 {
+	LIST-STYLE-TYPE: square; FONT-SIZE: x-small; FONT-FAMILY: Arial, 'Albany AMT', Helvetica, Helv; FONT-WEIGHT: normal; COLOR: #000000; FONT-STYLE: normal; BACKGROUND-COLOR: #fafbfe
+}
+.listitem8 {
+	LIST-STYLE-TYPE: square; FONT-SIZE: x-small; FONT-FAMILY: Arial, 'Albany AMT', Helvetica, Helv; FONT-WEIGHT: normal; COLOR: #000000; FONT-STYLE: normal; BACKGROUND-COLOR: #fafbfe
+}
+.listitem9 {
+	LIST-STYLE-TYPE: square; FONT-SIZE: x-small; FONT-FAMILY: Arial, 'Albany AMT', Helvetica, Helv; FONT-WEIGHT: normal; COLOR: #000000; FONT-STYLE: normal; BACKGROUND-COLOR: #fafbfe
+}
+.note {
+	FONT-SIZE: x-small; FONT-FAMILY: Arial, 'Albany AMT', Helvetica, Helv; FONT-WEIGHT: normal; COLOR: #112277; FONT-STYLE: normal; BACKGROUND-COLOR: #fafbfe
+}
+.notebanner {
+	FONT-SIZE: x-small; FONT-FAMILY: Arial, 'Albany AMT', Helvetica, Helv; FONT-WEIGHT: bold; COLOR: #112277; FONT-STYLE: normal; BACKGROUND-COLOR: #fafbfe
+}
+.notecontent {
+	FONT-SIZE: x-small; FONT-FAMILY: Arial, 'Albany AMT', Helvetica, Helv; FONT-WEIGHT: normal; COLOR: #112277; FONT-STYLE: normal; BACKGROUND-COLOR: #fafbfe
+}
+.notecontentfixed {
+	FONT-SIZE: x-small; FONT-FAMILY: 'Courier New', Courier; FONT-WEIGHT: normal; COLOR: #112277; FONT-STYLE: normal; BACKGROUND-COLOR: #fafbfe
+}
+.output {
+	FONT-SIZE: x-small; BORDER-TOP: #c1c1c1 1px solid; FONT-FAMILY: Arial, 'Albany AMT', Helvetica, Helv; BORDER-RIGHT: #c1c1c1 1px solid; BORDER-COLLAPSE: separate; BORDER-BOTTOM: #c1c1c1 1px solid; FONT-WEIGHT: normal; COLOR: #000000; FONT-STYLE: normal; BORDER-SPACING: 1px; BORDER-LEFT: #c1c1c1 1px solid; BACKGROUND-COLOR: #fafbfe
+}
+.pageno {
+	FONT-SIZE: x-small; FONT-FAMILY: Arial, 'Albany AMT', Helvetica, Helv; VERTICAL-ALIGN: top; FONT-WEIGHT: bold; COLOR: #112277; FONT-STYLE: normal; TEXT-ALIGN: right; BORDER-SPACING: 0px; BACKGROUND-COLOR: #fafbfe
+}
+.pages {
+	LIST-STYLE-TYPE: decimal; FONT-SIZE: x-small; FONT-FAMILY: Arial, 'Albany AMT', Helvetica, Helv; FONT-WEIGHT: normal; COLOR: #000000; FONT-STYLE: normal; MARGIN-LEFT: 8px; BACKGROUND-COLOR: #fafbfe; MARGIN-RIGHT: 8px
+}
+.pagesdate {
+	FONT-SIZE: x-small; FONT-FAMILY: Arial, 'Albany AMT', Helvetica, Helv; WIDTH: 100%; FONT-WEIGHT: normal; COLOR: #000000; FONT-STYLE: normal; BACKGROUND-COLOR: #fafbfe
+}
+.pagesitem {
+	LIST-STYLE-TYPE: none; FONT-SIZE: x-small; FONT-FAMILY: Arial, 'Albany AMT', Helvetica, Helv; FONT-WEIGHT: normal; COLOR: #000000; FONT-STYLE: normal; MARGIN-LEFT: 6pt
+}
+.pagesproclabel {
+	FONT-SIZE: x-small; FONT-FAMILY: Arial, 'Albany AMT', Helvetica, Helv; FONT-WEIGHT: bold; COLOR: #112277; FONT-STYLE: normal; BACKGROUND-COLOR: #fafbfe
+}
+.pagesprocname {
+	FONT-SIZE: x-small; FONT-FAMILY: Arial, 'Albany AMT', Helvetica, Helv; FONT-WEIGHT: bold; COLOR: #112277; FONT-STYLE: normal; BACKGROUND-COLOR: #fafbfe
+}
+.pagestitle {
+	FONT-SIZE: x-small; FONT-FAMILY: Arial, 'Albany AMT', Helvetica, Helv; FONT-WEIGHT: bold; COLOR: #112277; FONT-STYLE: italic; BACKGROUND-COLOR: #fafbfe
+}
+.paragraph {
+	FONT-SIZE: x-small; FONT-FAMILY: Arial, 'Albany AMT', Helvetica, Helv; FONT-WEIGHT: normal; COLOR: #000000; FONT-STYLE: normal; BACKGROUND-COLOR: #fafbfe
+}
+.parskip {
+	FONT-SIZE: x-small; BORDER-TOP: #000000 0px solid; FONT-FAMILY: Arial, 'Albany AMT', Helvetica, Helv; BORDER-RIGHT: #000000 0px solid; BORDER-BOTTOM: #000000 0px solid; FONT-WEIGHT: bold; FONT-STYLE: normal; BORDER-SPACING: 0px; BORDER-LEFT: #000000 0px solid
+}
+.prepage {
+	FONT-SIZE: x-small; FONT-FAMILY: Arial, 'Albany AMT', Helvetica, Helv; FONT-WEIGHT: normal; COLOR: #112277; FONT-STYLE: normal; TEXT-ALIGN: left; BACKGROUND-COLOR: #fafbfe
+}
+.proctitle {
+	FONT-SIZE: x-small; FONT-FAMILY: Arial, 'Albany AMT', Helvetica, Helv; FONT-WEIGHT: bold; COLOR: #112277; FONT-STYLE: normal; BACKGROUND-COLOR: #fafbfe
+}
+.proctitlefixed {
+	FONT-SIZE: x-small; FONT-FAMILY: 'Courier New', Courier, monospace; FONT-WEIGHT: bold; COLOR: #112277; FONT-STYLE: normal; BACKGROUND-COLOR: #fafbfe
+}
+.rowfooter {
+	FONT-SIZE: x-small; BORDER-TOP: #b0b7bb 0px solid; FONT-FAMILY: Arial, 'Albany AMT', Helvetica, Helv; BORDER-RIGHT: #b0b7bb 1px solid; BORDER-BOTTOM: #b0b7bb 1px solid; FONT-WEIGHT: bold; COLOR: #112277; FONT-STYLE: normal; BORDER-LEFT: #b0b7bb 0px solid; BACKGROUND-COLOR: #edf2f9
+}
+.rowfooteremphasis {
+	FONT-SIZE: x-small; BORDER-TOP: #b0b7bb 0px solid; FONT-FAMILY: Arial, 'Albany AMT', Helvetica, Helv; BORDER-RIGHT: #b0b7bb 1px solid; BORDER-BOTTOM: #b0b7bb 1px solid; FONT-WEIGHT: normal; COLOR: #112277; FONT-STYLE: italic; BORDER-LEFT: #b0b7bb 0px solid; BACKGROUND-COLOR: #edf2f9
+}
+.rowfooteremphasisfixed {
+	FONT-SIZE: x-small; BORDER-TOP: #b0b7bb 0px solid; FONT-FAMILY: 'Courier New', Courier, monospace; BORDER-RIGHT: #b0b7bb 1px solid; BORDER-BOTTOM: #b0b7bb 1px solid; FONT-WEIGHT: normal; COLOR: #112277; FONT-STYLE: italic; BORDER-LEFT: #b0b7bb 0px solid; BACKGROUND-COLOR: #edf2f9
+}
+.rowfooterempty {
+	FONT-SIZE: x-small; BORDER-TOP: #b0b7bb 0px solid; FONT-FAMILY: Arial, 'Albany AMT', Helvetica, Helv; BORDER-RIGHT: #b0b7bb 1px solid; BORDER-BOTTOM: #b0b7bb 1px solid; FONT-WEIGHT: bold; COLOR: #112277; FONT-STYLE: normal; BORDER-LEFT: #b0b7bb 0px solid; BACKGROUND-COLOR: #edf2f9
+}
+.rowfooterfixed {
+	FONT-SIZE: x-small; BORDER-TOP: #b0b7bb 0px solid; FONT-FAMILY: 'Courier New', Courier; BORDER-RIGHT: #b0b7bb 1px solid; BORDER-BOTTOM: #b0b7bb 1px solid; FONT-WEIGHT: normal; COLOR: #112277; FONT-STYLE: normal; BORDER-LEFT: #b0b7bb 0px solid; BACKGROUND-COLOR: #edf2f9
+}
+.rowfooterstrong {
+	FONT-SIZE: x-small; BORDER-TOP: #b0b7bb 0px solid; FONT-FAMILY: Arial, 'Albany AMT', Helvetica, Helv; BORDER-RIGHT: #b0b7bb 1px solid; BORDER-BOTTOM: #b0b7bb 1px solid; FONT-WEIGHT: bold; COLOR: #112277; FONT-STYLE: normal; BORDER-LEFT: #b0b7bb 0px solid; BACKGROUND-COLOR: #edf2f9
+}
+.rowfooterstrongfixed {
+	FONT-SIZE: x-small; BORDER-TOP: #b0b7bb 0px solid; FONT-FAMILY: 'Courier New', Courier, monospace; BORDER-RIGHT: #b0b7bb 1px solid; BORDER-BOTTOM: #b0b7bb 1px solid; FONT-WEIGHT: bold; COLOR: #112277; FONT-STYLE: normal; BORDER-LEFT: #b0b7bb 0px solid; BACKGROUND-COLOR: #edf2f9
+}
+.rowheader {
+	FONT-SIZE: x-small; BORDER-TOP: #b0b7bb 0px solid; FONT-FAMILY: Arial, 'Albany AMT', Helvetica, Helv; BORDER-RIGHT: #b0b7bb 1px solid; BORDER-BOTTOM: #b0b7bb 1px solid; FONT-WEIGHT: bold; COLOR: #112277; FONT-STYLE: normal; BORDER-LEFT: #b0b7bb 0px solid; BACKGROUND-COLOR: #edf2f9
+}
+.rowheaderemphasis {
+	FONT-SIZE: x-small; BORDER-TOP: #b0b7bb 0px solid; FONT-FAMILY: Arial, 'Albany AMT', Helvetica, Helv; BORDER-RIGHT: #b0b7bb 1px solid; BORDER-BOTTOM: #b0b7bb 1px solid; FONT-WEIGHT: normal; COLOR: #112277; FONT-STYLE: italic; BORDER-LEFT: #b0b7bb 0px solid; BACKGROUND-COLOR: #edf2f9
+}
+.rowheaderemphasisfixed {
+	FONT-SIZE: x-small; BORDER-TOP: #b0b7bb 0px solid; FONT-FAMILY: 'Courier New', Courier, monospace; BORDER-RIGHT: #b0b7bb 1px solid; BORDER-BOTTOM: #b0b7bb 1px solid; FONT-WEIGHT: normal; COLOR: #112277; FONT-STYLE: italic; BORDER-LEFT: #b0b7bb 0px solid; BACKGROUND-COLOR: #edf2f9
+}
+.rowheaderempty {
+	FONT-SIZE: x-small; BORDER-TOP: #b0b7bb 0px solid; FONT-FAMILY: Arial, 'Albany AMT', Helvetica, Helv; BORDER-RIGHT: #b0b7bb 1px solid; BORDER-BOTTOM: #b0b7bb 1px solid; FONT-WEIGHT: bold; COLOR: #112277; FONT-STYLE: normal; BORDER-LEFT: #b0b7bb 0px solid; BACKGROUND-COLOR: #edf2f9
+}
+.rowheaderfixed {
+	FONT-SIZE: x-small; BORDER-TOP: #b0b7bb 0px solid; FONT-FAMILY: 'Courier New', Courier; BORDER-RIGHT: #b0b7bb 1px solid; BORDER-BOTTOM: #b0b7bb 1px solid; FONT-WEIGHT: normal; COLOR: #112277; FONT-STYLE: normal; BORDER-LEFT: #b0b7bb 0px solid; BACKGROUND-COLOR: #edf2f9
+}
+.rowheaderstrong {
+	FONT-SIZE: x-small; BORDER-TOP: #b0b7bb 0px solid; FONT-FAMILY: Arial, 'Albany AMT', Helvetica, Helv; BORDER-RIGHT: #b0b7bb 1px solid; BORDER-BOTTOM: #b0b7bb 1px solid; FONT-WEIGHT: bold; COLOR: #112277; FONT-STYLE: normal; BORDER-LEFT: #b0b7bb 0px solid; BACKGROUND-COLOR: #edf2f9
+}
+.rowheaderstrongfixed {
+	FONT-SIZE: x-small; BORDER-TOP: #b0b7bb 0px solid; FONT-FAMILY: 'Courier New', Courier, monospace; BORDER-RIGHT: #b0b7bb 1px solid; BORDER-BOTTOM: #b0b7bb 1px solid; FONT-WEIGHT: bold; COLOR: #112277; FONT-STYLE: normal; BORDER-LEFT: #b0b7bb 0px solid; BACKGROUND-COLOR: #edf2f9
+}
+.systemfooter {
+	FONT-SIZE: x-small; FONT-FAMILY: Arial, 'Albany AMT', Helvetica, Helv; FONT-WEIGHT: normal; COLOR: #112277; FONT-STYLE: normal; BACKGROUND-COLOR: #fafbfe
+}
+.systemfooter10 {
+	FONT-SIZE: x-small; FONT-FAMILY: Arial, 'Albany AMT', Helvetica, Helv; FONT-WEIGHT: normal; COLOR: #112277; FONT-STYLE: normal; BACKGROUND-COLOR: #fafbfe
+}
+.systemfooter2 {
+	FONT-SIZE: x-small; FONT-FAMILY: Arial, 'Albany AMT', Helvetica, Helv; FONT-WEIGHT: normal; COLOR: #112277; FONT-STYLE: normal; BACKGROUND-COLOR: #fafbfe
+}
+.systemfooter3 {
+	FONT-SIZE: x-small; FONT-FAMILY: Arial, 'Albany AMT', Helvetica, Helv; FONT-WEIGHT: normal; COLOR: #112277; FONT-STYLE: normal; BACKGROUND-COLOR: #fafbfe
+}
+.systemfooter4 {
+	FONT-SIZE: x-small; FONT-FAMILY: Arial, 'Albany AMT', Helvetica, Helv; FONT-WEIGHT: normal; COLOR: #112277; FONT-STYLE: normal; BACKGROUND-COLOR: #fafbfe
+}
+.systemfooter5 {
+	FONT-SIZE: x-small; FONT-FAMILY: Arial, 'Albany AMT', Helvetica, Helv; FONT-WEIGHT: normal; COLOR: #112277; FONT-STYLE: normal; BACKGROUND-COLOR: #fafbfe
+}
+.systemfooter6 {
+	FONT-SIZE: x-small; FONT-FAMILY: Arial, 'Albany AMT', Helvetica, Helv; FONT-WEIGHT: normal; COLOR: #112277; FONT-STYLE: normal; BACKGROUND-COLOR: #fafbfe
+}
+.systemfooter7 {
+	FONT-SIZE: x-small; FONT-FAMILY: Arial, 'Albany AMT', Helvetica, Helv; FONT-WEIGHT: normal; COLOR: #112277; FONT-STYLE: normal; BACKGROUND-COLOR: #fafbfe
+}
+.systemfooter8 {
+	FONT-SIZE: x-small; FONT-FAMILY: Arial, 'Albany AMT', Helvetica, Helv; FONT-WEIGHT: normal; COLOR: #112277; FONT-STYLE: normal; BACKGROUND-COLOR: #fafbfe
+}
+.systemfooter9 {
+	FONT-SIZE: x-small; FONT-FAMILY: Arial, 'Albany AMT', Helvetica, Helv; FONT-WEIGHT: normal; COLOR: #112277; FONT-STYLE: normal; BACKGROUND-COLOR: #fafbfe
+}
+.systemtitle {
+	FONT-SIZE: small; FONT-FAMILY: Arial, 'Albany AMT', Helvetica, Helv; FONT-WEIGHT: bold; COLOR: #112277; FONT-STYLE: normal; BACKGROUND-COLOR: #fafbfe
+}
+.systemtitle10 {
+	FONT-SIZE: small; FONT-FAMILY: Arial, 'Albany AMT', Helvetica, Helv; FONT-WEIGHT: bold; COLOR: #112277; FONT-STYLE: normal; BACKGROUND-COLOR: #fafbfe
+}
+.systemtitle2 {
+	FONT-SIZE: small; FONT-FAMILY: Arial, 'Albany AMT', Helvetica, Helv; FONT-WEIGHT: bold; COLOR: #112277; FONT-STYLE: normal; BACKGROUND-COLOR: #fafbfe
+}
+.systemtitle3 {
+	FONT-SIZE: small; FONT-FAMILY: Arial, 'Albany AMT', Helvetica, Helv; FONT-WEIGHT: bold; COLOR: #112277; FONT-STYLE: normal; BACKGROUND-COLOR: #fafbfe
+}
+.systemtitle4 {
+	FONT-SIZE: small; FONT-FAMILY: Arial, 'Albany AMT', Helvetica, Helv; FONT-WEIGHT: bold; COLOR: #112277; FONT-STYLE: normal; BACKGROUND-COLOR: #fafbfe
+}
+.systemtitle5 {
+	FONT-SIZE: small; FONT-FAMILY: Arial, 'Albany AMT', Helvetica, Helv; FONT-WEIGHT: bold; COLOR: #112277; FONT-STYLE: normal; BACKGROUND-COLOR: #fafbfe
+}
+.systemtitle6 {
+	FONT-SIZE: small; FONT-FAMILY: Arial, 'Albany AMT', Helvetica, Helv; FONT-WEIGHT: bold; COLOR: #112277; FONT-STYLE: normal; BACKGROUND-COLOR: #fafbfe
+}
+.systemtitle7 {
+	FONT-SIZE: small; FONT-FAMILY: Arial, 'Albany AMT', Helvetica, Helv; FONT-WEIGHT: bold; COLOR: #112277; FONT-STYLE: normal; BACKGROUND-COLOR: #fafbfe
+}
+.systemtitle8 {
+	FONT-SIZE: small; FONT-FAMILY: Arial, 'Albany AMT', Helvetica, Helv; FONT-WEIGHT: bold; COLOR: #112277; FONT-STYLE: normal; BACKGROUND-COLOR: #fafbfe
+}
+.systemtitle9 {
+	FONT-SIZE: small; FONT-FAMILY: Arial, 'Albany AMT', Helvetica, Helv; FONT-WEIGHT: bold; COLOR: #112277; FONT-STYLE: normal; BACKGROUND-COLOR: #fafbfe
+}
+.systitleandfootercontainer {
+	FONT-SIZE: x-small; BORDER-TOP: #000000 0px solid; FONT-FAMILY: Arial, 'Albany AMT', Helvetica, Helv; BORDER-RIGHT: #000000 0px solid; WIDTH: 100%; BORDER-BOTTOM: #000000 0px solid; FONT-WEIGHT: normal; COLOR: #000000; FONT-STYLE: normal; BORDER-SPACING: 1px; BORDER-LEFT: #000000 0px solid; BACKGROUND-COLOR: #fafbfe
+}
+.table {
+	BORDER-TOP: #c1c1c1 1px solid; BORDER-RIGHT: #c1c1c1 0px solid; BORDER-COLLAPSE: collapse; BORDER-BOTTOM: #c1c1c1 0px solid; BORDER-SPACING: 0px; BORDER-LEFT: #c1c1c1 1px solid
+}
+.top_stacked_value {
+	BORDER-TOP: 0px; BORDER-RIGHT: 0px; BORDER-BOTTOM: 0px; PADDING-BOTTOM: 1px; BORDER-LEFT: 0px
+}
+.middle_stacked_value {
+	BORDER-TOP: 0px; BORDER-RIGHT: 0px; BORDER-BOTTOM: 0px; PADDING-BOTTOM: 1px; PADDING-TOP: 1px; BORDER-LEFT: 0px
+}
+.bottom_stacked_value {
+	BORDER-TOP: 0px; BORDER-RIGHT: 0px; BORDER-BOTTOM: 0px; PADDING-TOP: 1px; BORDER-LEFT: 0px
+}
+.titleandnotecontainer {
+	FONT-SIZE: x-small; BORDER-TOP: #000000 0px solid; FONT-FAMILY: Arial, 'Albany AMT', Helvetica, Helv; BORDER-RIGHT: #000000 0px solid; WIDTH: 100%; BORDER-BOTTOM: #000000 0px solid; FONT-WEIGHT: normal; COLOR: #000000; FONT-STYLE: normal; BORDER-SPACING: 1px; BORDER-LEFT: #000000 0px solid; BACKGROUND-COLOR: #fafbfe
+}
+.titlesandfooters {
+	FONT-SIZE: x-small; FONT-FAMILY: Arial, 'Albany AMT', Helvetica, Helv; FONT-WEIGHT: bold; COLOR: #112277; FONT-STYLE: normal; BACKGROUND-COLOR: #fafbfe
+}
+.usertext {
+	FONT-SIZE: x-small; FONT-FAMILY: Arial, 'Albany AMT', Helvetica, Helv; FONT-WEIGHT: normal; COLOR: #112277; FONT-STYLE: normal; BACKGROUND-COLOR: #fafbfe
+}
+.visitedlink {
+	COLOR: #800080
+}
+.warnbanner {
+	FONT-SIZE: x-small; FONT-FAMILY: Arial, 'Albany AMT', Helvetica, Helv; FONT-WEIGHT: bold; COLOR: #112277; FONT-STYLE: normal; BACKGROUND-COLOR: #fafbfe
+}
+.warncontent {
+	FONT-SIZE: x-small; FONT-FAMILY: Arial, 'Albany AMT', Helvetica, Helv; FONT-WEIGHT: normal; COLOR: #112277; FONT-STYLE: normal; BACKGROUND-COLOR: #fafbfe
+}
+.warncontentfixed {
+	FONT-SIZE: x-small; FONT-FAMILY: 'Courier New', Courier; FONT-WEIGHT: normal; COLOR: #112277; FONT-STYLE: normal; BACKGROUND-COLOR: #fafbfe
+}
+.l {
+	TEXT-ALIGN: left
+}
+.c {
+	TEXT-ALIGN: center
+}
+.r {
+	TEXT-ALIGN: right
+}
+.d {
+	TEXT-ALIGN: right
+}
+.j {
+	TEXT-ALIGN: justify
+}
+.t {
+	VERTICAL-ALIGN: top
+}
+.m {
+	VERTICAL-ALIGN: middle
+}
+.b {
+	VERTICAL-ALIGN: bottom
+}
+TD {
+	VERTICAL-ALIGN: top
+}
+TH {
+	VERTICAL-ALIGN: top
+}
+.stacked_cell {
+	PADDING-BOTTOM: 0px; PADDING-TOP: 0px; PADDING-LEFT: 0px; PADDING-RIGHT: 0px
+}
+</STYLE>
+</HEAD>
+<BODY class=body><A name=IDX></A>
+<TABLE 
+style="BORDER-TOP: #000000 0px solid; BORDER-RIGHT: #000000 0px solid; BORDER-BOTTOM: #000000 0px solid; BORDER-SPACING: 0px; BORDER-LEFT: #000000 0px solid" 
+cellSpacing=0 cellPadding=0 rules=none width="100%" frame=void>
+  <TBODY>
+  <TR>
+    <TD class="l usertext"><SPAN class=c 
+      style="FONT-SIZE: 12pt">Evidence-Based Quality Improvement Analytics 
+      Project</SPAN></TD></TR></TBODY></TABLE>
+<TABLE 
+style="BORDER-TOP: #000000 0px solid; BORDER-RIGHT: #000000 0px solid; BORDER-BOTTOM: #000000 0px solid; BORDER-SPACING: 0px; BORDER-LEFT: #000000 0px solid" 
+cellSpacing=0 cellPadding=0 rules=none width="100%" frame=void>
+  <TBODY>
+  <TR>
+    <TD class="l usertext"><SPAN class=c style="FONT-SIZE: 11pt">HIM 6464C 
+      Final Project</SPAN></TD></TR></TBODY></TABLE>
+<TABLE 
+style="BORDER-TOP: #000000 0px solid; BORDER-RIGHT: #000000 0px solid; BORDER-BOTTOM: #000000 0px solid; BORDER-SPACING: 0px; BORDER-LEFT: #000000 0px solid" 
+cellSpacing=0 cellPadding=0 rules=none width="100%" frame=void>
+  <TBODY>
+  <TR>
+    <TD class="l usertext"><SPAN class=c style="FONT-SIZE: 11pt">Chi Vo, 
+      Hannah Retamero Cid, Lindsey Long</SPAN></TD></TR></TBODY></TABLE>
+<TABLE 
+style="BORDER-TOP: #000000 0px solid; BORDER-RIGHT: #000000 0px solid; BORDER-BOTTOM: #000000 0px solid; BORDER-SPACING: 0px; BORDER-LEFT: #000000 0px solid" 
+cellSpacing=0 cellPadding=0 rules=none width="100%" frame=void>
+  <TBODY>
+  <TR>
+    <TD class="l usertext"><SPAN class=c 
+      style="FONT-SIZE: 14pt; FONT-WEIGHT: bold">Part 1: Research 
+    Question</SPAN></TD></TR></TBODY></TABLE>
+<TABLE 
+style="BORDER-TOP: #000000 0px solid; BORDER-RIGHT: #000000 0px solid; BORDER-BOTTOM: #000000 0px solid; BORDER-SPACING: 0px; BORDER-LEFT: #000000 0px solid" 
+cellSpacing=0 cellPadding=0 rules=none width="100%" frame=void>
+  <TBODY>
+  <TR>
+    <TD class="l usertext">Among patients eligible for breast cancer 
+      screening, is completingan annual wellness visit associated with higher 
+      odds of beingup-to-date on breast cancer screening after adjusting for 
+      age,insurance type, and rural or urban residence?</TD></TR></TBODY></TABLE>
+<TABLE 
+style="BORDER-TOP: #000000 0px solid; BORDER-RIGHT: #000000 0px solid; BORDER-BOTTOM: #000000 0px solid; BORDER-SPACING: 0px; BORDER-LEFT: #000000 0px solid" 
+cellSpacing=0 cellPadding=0 rules=none width="100%" frame=void>
+  <TBODY>
+  <TR>
+    <TD class="l usertext"><SPAN class=c 
+      style="FONT-SIZE: 12pt; FONT-WEIGHT: bold">Hypothesis</SPAN></TD></TR></TBODY></TABLE>
+<TABLE 
+style="BORDER-TOP: #000000 0px solid; BORDER-RIGHT: #000000 0px solid; BORDER-BOTTOM: #000000 0px solid; BORDER-SPACING: 0px; BORDER-LEFT: #000000 0px solid" 
+cellSpacing=0 cellPadding=0 rules=none width="100%" frame=void>
+  <TBODY>
+  <TR>
+    <TD class="l usertext">Patients who complete an annual wellness visit will 
+      have higherodds of being up-to-date on breast cancer screening compared 
+      withpatients who do not complete an annual wellness visit, even 
+      afteradjusting for age, insurance type, and rural or urban 
+  residence.</TD></TR></TBODY></TABLE>
+<TABLE 
+style="BORDER-TOP: #000000 0px solid; BORDER-RIGHT: #000000 0px solid; BORDER-BOTTOM: #000000 0px solid; BORDER-SPACING: 0px; BORDER-LEFT: #000000 0px solid" 
+cellSpacing=0 cellPadding=0 rules=none width="100%" frame=void>
+  <TBODY>
+  <TR>
+    <TD class="l usertext"><SPAN class=c 
+      style="FONT-SIZE: 14pt; FONT-WEIGHT: bold">Part 2: SAS 
+  Analytics</SPAN></TD></TR></TBODY></TABLE>
+<TABLE 
+style="BORDER-TOP: #000000 0px solid; BORDER-RIGHT: #000000 0px solid; BORDER-BOTTOM: #000000 0px solid; BORDER-SPACING: 0px; BORDER-LEFT: #000000 0px solid" 
+cellSpacing=0 cellPadding=0 rules=none width="100%" frame=void>
+  <TBODY>
+  <TR>
+    <TD class="l usertext"><SPAN class=c 
+      style="FONT-SIZE: 12pt; FONT-WEIGHT: bold">Data Management and 
+      Preparation</SPAN></TD></TR></TBODY></TABLE>
+<DIV class=branch>
+<DIV>
+<DIV align=center>
+<TABLE class=table borderColor=#c1c1c1 cellSpacing=0 cellPadding=5 rules=all 
+summary="Procedure Contents: Attributes" frame=box>
+  <COLGROUP>
+  <COL>
+  <COL>
+  <COL>
+  <COL></COLGROUP>
+  <TBODY>
+  <TR>
+    <TH class="l rowheader" scope=row>Data Set Name</TH>
+    <TD class="l data">WORK.BC_ANALYSIS</TD>
+    <TH class="l rowheader" scope=row>Observations</TH>
+    <TD class="l data">0</TD></TR>
+  <TR>
+    <TH class="l rowheader" scope=row>Member Type</TH>
+    <TD class="l data">DATA</TD>
+    <TH class="l rowheader" scope=row>Variables</TH>
+    <TD class="l data">5</TD></TR>
+  <TR>
+    <TH class="l rowheader" scope=row>Engine</TH>
+    <TD class="l data">V9</TD>
+    <TH class="l rowheader" scope=row>Indexes</TH>
+    <TD class="l data">0</TD></TR>
+  <TR>
+    <TH class="l rowheader" scope=row>Created</TH>
+    <TD class="l data">12/09/2026 01:29:58</TD>
+    <TH class="l rowheader" scope=row>Observation Length</TH>
+    <TD class="l data">40</TD></TR>
+  <TR>
+    <TH class="l rowheader" scope=row>Last Modified</TH>
+    <TD class="l data">12/09/2026 01:29:58</TD>
+    <TH class="l rowheader" scope=row>Deleted Observations</TH>
+    <TD class="l data">0</TD></TR>
+  <TR>
+    <TH class="l rowheader" scope=row>Protection</TH>
+    <TD class="l data">&nbsp;</TD>
+    <TH class="l rowheader" scope=row>Compressed</TH>
+    <TD class="l data">NO</TD></TR>
+  <TR>
+    <TH class="l rowheader" scope=row>Data Set Type</TH>
+    <TD class="l data">&nbsp;</TD>
+    <TH class="l rowheader" scope=row>Sorted</TH>
+    <TD class="l data">NO</TD></TR>
+  <TR>
+    <TH class="l rowheader" scope=row>Label</TH>
+    <TD class="l data">&nbsp;</TD>
+    <TH class="l rowheader" scope=row>&nbsp;</TH>
+    <TD class="l data">&nbsp;</TD></TR>
+  <TR>
+    <TH class="l rowheader" scope=row>Data Representation</TH>
+    <TD class="l data">WINDOWS_64</TD>
+    <TH class="l rowheader" scope=row>&nbsp;</TH>
+    <TD class="l data">&nbsp;</TD></TR>
+  <TR>
+    <TH class="l rowheader" scope=row>Encoding</TH>
+    <TD class="l data">wlatin1 Western (Windows)</TD>
+    <TH class="l rowheader" scope=row>&nbsp;</TH>
+    <TD class="l data">&nbsp;</TD></TR></TBODY></TABLE></DIV></DIV><BR><A 
+name=IDX1></A>
+<DIV>
+<DIV align=center>
+<TABLE class=table borderColor=#c1c1c1 cellSpacing=0 cellPadding=5 rules=all 
+summary="Procedure Contents: Engine/Host Information" frame=box>
+  <COLGROUP>
+  <COL>
+  <COL></COLGROUP>
+  <THEAD>
+  <TR>
+    <TH class="c b header" colSpan=2 scope=colgroup>Engine/Host Dependent 
+      Information</TH></TR></THEAD>
+  <TBODY>
+  <TR>
+    <TH class="l rowheader" scope=row>Data Set Page Size</TH>
+    <TD class="l data">65536</TD></TR>
+  <TR>
+    <TH class="l rowheader" scope=row>Number of Data Set Pages</TH>
+    <TD class="l data">1</TD></TR>
+  <TR>
+    <TH class="l rowheader" scope=row>First Data Page</TH>
+    <TD class="l data">1</TD></TR>
+  <TR>
+    <TH class="l rowheader" scope=row>Max Obs per Page</TH>
+    <TD class="l data">1632</TD></TR>
+  <TR>
+    <TH class="l rowheader" scope=row>Obs in First Data Page</TH>
+    <TD class="l data">0</TD></TR>
+  <TR>
+    <TH class="l rowheader" scope=row>Number of Data Set Repairs</TH>
+    <TD class="l data">0</TD></TR>
+  <TR>
+    <TH class="l rowheader" scope=row>ExtendObsCounter</TH>
+    <TD class="l data">YES</TD></TR>
+  <TR>
+    <TH class="l rowheader" scope=row>Filename</TH>
+    <TD class="l data">C:\Users\li302647\AppData\Local\Temp\SAS Temporary 
+      Files\_TD21212_NET2777105_\bc_analysis.sas7bdat</TD></TR>
+  <TR>
+    <TH class="l rowheader" scope=row>Release Created</TH>
+    <TD class="l data">9.0401M9</TD></TR>
+  <TR>
+    <TH class="l rowheader" scope=row>Host Created</TH>
+    <TD class="l data">X64_DSRV+</TD></TR>
+  <TR>
+    <TH class="l rowheader" scope=row>Owner Name</TH>
+    <TD class="l data">NET\li302647</TD></TR>
+  <TR>
+    <TH class="l rowheader" scope=row>File Size</TH>
+    <TD class="l data">128KB</TD></TR>
+  <TR>
+    <TH class="l rowheader" scope=row>File Size (bytes)</TH>
+    <TD class="l data">131072</TD></TR></TBODY></TABLE></DIV></DIV><BR><A 
+name=IDX2></A>
+<DIV>
+<DIV align=center>
+<TABLE class=table borderColor=#c1c1c1 cellSpacing=0 cellPadding=5 rules=all 
+summary="Procedure Contents: Variables" frame=box>
+  <COLGROUP>
+  <COL></COLGROUP>
+  <COLGROUP>
+  <COL>
+  <COL>
+  <COL>
+  <COL></COLGROUP>
+  <THEAD>
+  <TR>
+    <TH class="c b header" colSpan=5 scope=colgroup>Alphabetic List of 
+      Variables and Attributes</TH></TR>
+  <TR>
+    <TH class="r b header" scope=col>#</TH>
+    <TH class="l b header" scope=col>Variable</TH>
+    <TH class="l b header" scope=col>Type</TH>
+    <TH class="r b header" scope=col>Len</TH>
+    <TH class="l b header" scope=col>Label</TH></TR></THEAD>
+  <TBODY>
+  <TR>
+    <TH class="r rowheader" scope=row>1</TH>
+    <TD class="l data">Age</TD>
+    <TD class="l data">Num</TD>
+    <TD class="r data">8</TD>
+    <TD class="l data">Patient Age</TD></TR>
+  <TR>
+    <TH class="r rowheader" scope=row>2</TH>
+    <TD class="l data">Annual_Wellness_Visit</TD>
+    <TD class="l data">Num</TD>
+    <TD class="r data">8</TD>
+    <TD class="l data">Annual Wellness Visit</TD></TR>
+  <TR>
+    <TH class="r rowheader" scope=row>3</TH>
+    <TD class="l data">Insurance</TD>
+    <TD class="l data">Num</TD>
+    <TD class="r data">8</TD>
+    <TD class="l data">Insurance Type</TD></TR>
+  <TR>
+    <TH class="r rowheader" scope=row>4</TH>
+    <TD class="l data">Rural_Urban</TD>
+    <TD class="l data">Num</TD>
+    <TD class="r data">8</TD>
+    <TD class="l data">Residence Location</TD></TR>
+  <TR>
+    <TH class="r rowheader" scope=row>5</TH>
+    <TD class="l data">Up_To_Date_Screening</TD>
+    <TD class="l data">Num</TD>
+    <TD class="r data">8</TD>
+    <TD class="l data">Up-to-Date Breast Cancer 
+Screening</TD></TR></TBODY></TABLE></DIV></DIV><BR></DIV>
+<TABLE 
+style="BORDER-TOP: #000000 0px solid; BORDER-RIGHT: #000000 0px solid; BORDER-BOTTOM: #000000 0px solid; BORDER-SPACING: 0px; BORDER-LEFT: #000000 0px solid" 
+cellSpacing=0 cellPadding=0 rules=none width="100%" frame=void>
+  <TBODY>
+  <TR>
+    <TD class="l usertext"><SPAN class=c 
+      style="FONT-SIZE: 12pt; FONT-WEIGHT: bold">Data Management 
+      Interpretation</SPAN></TD></TR></TBODY></TABLE>
+<TABLE 
+style="BORDER-TOP: #000000 0px solid; BORDER-RIGHT: #000000 0px solid; BORDER-BOTTOM: #000000 0px solid; BORDER-SPACING: 0px; BORDER-LEFT: #000000 0px solid" 
+cellSpacing=0 cellPadding=0 rules=none width="100%" frame=void>
+  <TBODY>
+  <TR>
+    <TD class="l usertext">The dataset was reviewed to confirm the variable 
+      names,data types, and formats. A separate analysis datasetwas created to 
+      keep the original data unchanged.</TD></TR></TBODY></TABLE>
+<TABLE 
+style="BORDER-TOP: #000000 0px solid; BORDER-RIGHT: #000000 0px solid; BORDER-BOTTOM: #000000 0px solid; BORDER-SPACING: 0px; BORDER-LEFT: #000000 0px solid" 
+cellSpacing=0 cellPadding=0 rules=none width="100%" frame=void>
+  <TBODY>
+  <TR>
+    <TD class="l usertext">Variable labels and formats were applied to make 
+      theresults easier to understand. The main variables wereannual wellness 
+      visit status, breast cancer screeningstatus, age, insurance type, and 
+      rural or urban residence.</TD></TR></TBODY></TABLE>
+<TABLE 
+style="BORDER-TOP: #000000 0px solid; BORDER-RIGHT: #000000 0px solid; BORDER-BOTTOM: #000000 0px solid; BORDER-SPACING: 0px; BORDER-LEFT: #000000 0px solid" 
+cellSpacing=0 cellPadding=0 rules=none width="100%" frame=void>
+  <TBODY>
+  <TR>
+    <TD class="l usertext">The dataset was also checked for missing values.The 
+      existing categories were appropriate for the plannedanalysis, so no 
+      additional recoding was needed.</TD></TR></TBODY></TABLE>
+<TABLE 
+style="BORDER-TOP: #000000 0px solid; BORDER-RIGHT: #000000 0px solid; BORDER-BOTTOM: #000000 0px solid; BORDER-SPACING: 0px; BORDER-LEFT: #000000 0px solid" 
+cellSpacing=0 cellPadding=0 rules=none width="100%" frame=void>
+  <TBODY>
+  <TR>
+    <TD class="l usertext"><SPAN class=c 
+      style="FONT-SIZE: 14pt; FONT-WEIGHT: bold">Descriptive 
+  Analysis</SPAN></TD></TR></TBODY></TABLE>
+<TABLE 
+style="BORDER-TOP: #000000 0px solid; BORDER-RIGHT: #000000 0px solid; BORDER-BOTTOM: #000000 0px solid; BORDER-SPACING: 0px; BORDER-LEFT: #000000 0px solid" 
+cellSpacing=0 cellPadding=0 rules=none width="100%" frame=void>
+  <TBODY>
+  <TR>
+    <TD class="l usertext"><SPAN class=c 
+      style="FONT-SIZE: 12pt; FONT-WEIGHT: bold">Interpretation of Table 
+    1</SPAN></TD></TR></TBODY></TABLE>
+<TABLE 
+style="BORDER-TOP: #000000 0px solid; BORDER-RIGHT: #000000 0px solid; BORDER-BOTTOM: #000000 0px solid; BORDER-SPACING: 0px; BORDER-LEFT: #000000 0px solid" 
+cellSpacing=0 cellPadding=0 rules=none width="100%" frame=void>
+  <TBODY>
+  <TR>
+    <TD class="l usertext">Table 1 describes the patients included in the 
+      study.A total of 500 patients were included, with an averageage of 57.8 
+      years.</TD></TR></TBODY></TABLE>
+<TABLE 
+style="BORDER-TOP: #000000 0px solid; BORDER-RIGHT: #000000 0px solid; BORDER-BOTTOM: #000000 0px solid; BORDER-SPACING: 0px; BORDER-LEFT: #000000 0px solid" 
+cellSpacing=0 cellPadding=0 rules=none width="100%" frame=void>
+  <TBODY>
+  <TR>
+    <TD class="l usertext">Most patients completed an annual wellness visit 
+      (68.8%)and lived in urban areas (66.0%). Commercial insurancewas the most 
+      common insurance type (49.2%).</TD></TR></TBODY></TABLE>
+<TABLE 
+style="BORDER-TOP: #000000 0px solid; BORDER-RIGHT: #000000 0px solid; BORDER-BOTTOM: #000000 0px solid; BORDER-SPACING: 0px; BORDER-LEFT: #000000 0px solid" 
+cellSpacing=0 cellPadding=0 rules=none width="100%" frame=void>
+  <TBODY>
+  <TR>
+    <TD class="l usertext">Overall, 76.4% of patients were up-to-date on 
+      breastcancer screening. These results give us a betterunderstanding of the 
+      study population before examiningthe relationship between wellness visits 
+      and screening.</TD></TR></TBODY></TABLE>
+<TABLE 
+style="BORDER-TOP: #000000 0px solid; BORDER-RIGHT: #000000 0px solid; BORDER-BOTTOM: #000000 0px solid; BORDER-SPACING: 0px; BORDER-LEFT: #000000 0px solid" 
+cellSpacing=0 cellPadding=0 rules=none width="100%" frame=void>
+  <TBODY>
+  <TR>
+    <TD class="l usertext"><SPAN class=c 
+      style="FONT-SIZE: 12pt; FONT-WEIGHT: bold">Interpretation of Table 
+    2</SPAN></TD></TR></TBODY></TABLE>
+<TABLE 
+style="BORDER-TOP: #000000 0px solid; BORDER-RIGHT: #000000 0px solid; BORDER-BOTTOM: #000000 0px solid; BORDER-SPACING: 0px; BORDER-LEFT: #000000 0px solid" 
+cellSpacing=0 cellPadding=0 rules=none width="100%" frame=void>
+  <TBODY>
+  <TR>
+    <TD class="l usertext">Table 2 compares breast cancer screening status 
+      betweenpatients who completed an annual wellness visit andthose who did 
+      not.</TD></TR></TBODY></TABLE>
+<TABLE 
+style="BORDER-TOP: #000000 0px solid; BORDER-RIGHT: #000000 0px solid; BORDER-BOTTOM: #000000 0px solid; BORDER-SPACING: 0px; BORDER-LEFT: #000000 0px solid" 
+cellSpacing=0 cellPadding=0 rules=none width="100%" frame=void>
+  <TBODY>
+  <TR>
+    <TD class="l usertext">Among patients who completed an annual wellness 
+      visit,78.8% were up-to-date on breast cancer screening,compared with 71.2% 
+      of patients who did not completean annual wellness 
+visit.</TD></TR></TBODY></TABLE>
+<TABLE 
+style="BORDER-TOP: #000000 0px solid; BORDER-RIGHT: #000000 0px solid; BORDER-BOTTOM: #000000 0px solid; BORDER-SPACING: 0px; BORDER-LEFT: #000000 0px solid" 
+cellSpacing=0 cellPadding=0 rules=none width="100%" frame=void>
+  <TBODY>
+  <TR>
+    <TD class="l usertext">Although the screening percentage was higher 
+      amongpatients who completed a wellness visit, the chi-squaretest was not 
+      statistically significant (p = 0.063).</TD></TR></TBODY></TABLE>
+<TABLE 
+style="BORDER-TOP: #000000 0px solid; BORDER-RIGHT: #000000 0px solid; BORDER-BOTTOM: #000000 0px solid; BORDER-SPACING: 0px; BORDER-LEFT: #000000 0px solid" 
+cellSpacing=0 cellPadding=0 rules=none width="100%" frame=void>
+  <TBODY>
+  <TR>
+    <TD class="l usertext">This suggests a possible relationship between 
+      annualwellness visits and screening status, but additionalanalysis is 
+      needed to account for other patient factors.</TD></TR></TBODY></TABLE>
+<TABLE 
+style="BORDER-TOP: #000000 0px solid; BORDER-RIGHT: #000000 0px solid; BORDER-BOTTOM: #000000 0px solid; BORDER-SPACING: 0px; BORDER-LEFT: #000000 0px solid" 
+cellSpacing=0 cellPadding=0 rules=none width="100%" frame=void>
+  <TBODY>
+  <TR>
+    <TD class="l usertext"><SPAN class=c 
+      style="FONT-SIZE: 12pt; FONT-WEIGHT: bold">Interpretation of Figure 
+      1</SPAN></TD></TR></TBODY></TABLE>
+<TABLE 
+style="BORDER-TOP: #000000 0px solid; BORDER-RIGHT: #000000 0px solid; BORDER-BOTTOM: #000000 0px solid; BORDER-SPACING: 0px; BORDER-LEFT: #000000 0px solid" 
+cellSpacing=0 cellPadding=0 rules=none width="100%" frame=void>
+  <TBODY>
+  <TR>
+    <TD class="l usertext">Figure 1 shows the distribution of breast 
+      cancerscreening status among patients who completed anannual wellness 
+      visit and those who did not.</TD></TR></TBODY></TABLE>
+<TABLE 
+style="BORDER-TOP: #000000 0px solid; BORDER-RIGHT: #000000 0px solid; BORDER-BOTTOM: #000000 0px solid; BORDER-SPACING: 0px; BORDER-LEFT: #000000 0px solid" 
+cellSpacing=0 cellPadding=0 rules=none width="100%" frame=void>
+  <TBODY>
+  <TR>
+    <TD class="l usertext">The results in Table 2 show that patients who 
+      completeda wellness visit had a higher rate of up-to-date screening.This 
+      suggests that wellness visits may provide anopportunity for healthcare 
+      providers to discusspreventive care and encourage recommended 
+    screenings.</TD></TR></TBODY></TABLE>
+<TABLE 
+style="BORDER-TOP: #000000 0px solid; BORDER-RIGHT: #000000 0px solid; BORDER-BOTTOM: #000000 0px solid; BORDER-SPACING: 0px; BORDER-LEFT: #000000 0px solid" 
+cellSpacing=0 cellPadding=0 rules=none width="100%" frame=void>
+  <TBODY>
+  <TR>
+    <TD class="l usertext"><SPAN class=c 
+      style="FONT-SIZE: 12pt; FONT-WEIGHT: bold">Interpretation of Figure 
+      2</SPAN></TD></TR></TBODY></TABLE>
+<TABLE 
+style="BORDER-TOP: #000000 0px solid; BORDER-RIGHT: #000000 0px solid; BORDER-BOTTOM: #000000 0px solid; BORDER-SPACING: 0px; BORDER-LEFT: #000000 0px solid" 
+cellSpacing=0 cellPadding=0 rules=none width="100%" frame=void>
+  <TBODY>
+  <TR>
+    <TD class="l usertext">Figure 2 compares breast cancer screening 
+      statusbetween patients living in rural and urban 
+areas.</TD></TR></TBODY></TABLE>
+<TABLE 
+style="BORDER-TOP: #000000 0px solid; BORDER-RIGHT: #000000 0px solid; BORDER-BOTTOM: #000000 0px solid; BORDER-SPACING: 0px; BORDER-LEFT: #000000 0px solid" 
+cellSpacing=0 cellPadding=0 rules=none width="100%" frame=void>
+  <TBODY>
+  <TR>
+    <TD class="l usertext">Patients living in urban areas appeared more 
+      likelyto be up-to-date on screening than patients livingin rural 
+  areas.</TD></TR></TBODY></TABLE>
+<TABLE 
+style="BORDER-TOP: #000000 0px solid; BORDER-RIGHT: #000000 0px solid; BORDER-BOTTOM: #000000 0px solid; BORDER-SPACING: 0px; BORDER-LEFT: #000000 0px solid" 
+cellSpacing=0 cellPadding=0 rules=none width="100%" frame=void>
+  <TBODY>
+  <TR>
+    <TD class="l usertext">This difference is important because patients 
+      inrural communities may face challenges related totransportation, 
+      appointment availability, or accessto screening 
+facilities.</TD></TR></TBODY></TABLE>
+<TABLE 
+style="BORDER-TOP: #000000 0px solid; BORDER-RIGHT: #000000 0px solid; BORDER-BOTTOM: #000000 0px solid; BORDER-SPACING: 0px; BORDER-LEFT: #000000 0px solid" 
+cellSpacing=0 cellPadding=0 rules=none width="100%" frame=void>
+  <TBODY>
+  <TR>
+    <TD class="l usertext">Although these possible barriers were not 
+      directlymeasured in this analysis, the results suggest thatgeographic 
+      differences deserve further attention.</TD></TR></TBODY></TABLE>
+<TABLE 
+style="BORDER-TOP: #000000 0px solid; BORDER-RIGHT: #000000 0px solid; BORDER-BOTTOM: #000000 0px solid; BORDER-SPACING: 0px; BORDER-LEFT: #000000 0px solid" 
+cellSpacing=0 cellPadding=0 rules=none width="100%" frame=void>
+  <TBODY>
+  <TR>
+    <TD class="l usertext"><SPAN class=c 
+      style="FONT-SIZE: 12pt; FONT-WEIGHT: bold">Interpretation of the Crude 
+      Logistic Regression</SPAN></TD></TR></TBODY></TABLE>
+<TABLE 
+style="BORDER-TOP: #000000 0px solid; BORDER-RIGHT: #000000 0px solid; BORDER-BOTTOM: #000000 0px solid; BORDER-SPACING: 0px; BORDER-LEFT: #000000 0px solid" 
+cellSpacing=0 cellPadding=0 rules=none width="100%" frame=void>
+  <TBODY>
+  <TR>
+    <TD class="l usertext">The crude logistic regression examined the 
+      relationshipbetween annual wellness visits and breast cancer 
+      screeningwithout adjusting for other patient 
+characteristics.</TD></TR></TBODY></TABLE>
+<TABLE 
+style="BORDER-TOP: #000000 0px solid; BORDER-RIGHT: #000000 0px solid; BORDER-BOTTOM: #000000 0px solid; BORDER-SPACING: 0px; BORDER-LEFT: #000000 0px solid" 
+cellSpacing=0 cellPadding=0 rules=none width="100%" frame=void>
+  <TBODY>
+  <TR>
+    <TD class="l usertext">Patients who completed an annual wellness visit 
+      had1.51 times the odds of being up-to-date on breastcancer screening 
+      compared with those who did notcomplete a wellness 
+visit.</TD></TR></TBODY></TABLE>
+<TABLE 
+style="BORDER-TOP: #000000 0px solid; BORDER-RIGHT: #000000 0px solid; BORDER-BOTTOM: #000000 0px solid; BORDER-SPACING: 0px; BORDER-LEFT: #000000 0px solid" 
+cellSpacing=0 cellPadding=0 rules=none width="100%" frame=void>
+  <TBODY>
+  <TR>
+    <TD class="l usertext">The odds ratio was 1.51, with a 95% confidence 
+      intervalof 0.98 to 2.32 and a p-value of 0.0637.</TD></TR></TBODY></TABLE>
+<TABLE 
+style="BORDER-TOP: #000000 0px solid; BORDER-RIGHT: #000000 0px solid; BORDER-BOTTOM: #000000 0px solid; BORDER-SPACING: 0px; BORDER-LEFT: #000000 0px solid" 
+cellSpacing=0 cellPadding=0 rules=none width="100%" frame=void>
+  <TBODY>
+  <TR>
+    <TD class="l usertext">Although the association was positive, it was 
+      notstatistically significant at the 0.05 level.This made it important to 
+      examine whether therelationship changed after adjusting for other 
+    factors.</TD></TR></TBODY></TABLE>
+<TABLE 
+style="BORDER-TOP: #000000 0px solid; BORDER-RIGHT: #000000 0px solid; BORDER-BOTTOM: #000000 0px solid; BORDER-SPACING: 0px; BORDER-LEFT: #000000 0px solid" 
+cellSpacing=0 cellPadding=0 rules=none width="100%" frame=void>
+  <TBODY>
+  <TR>
+    <TD class="l usertext"><SPAN class=c 
+      style="FONT-SIZE: 12pt; FONT-WEIGHT: bold">Interpretation of the Adjusted 
+      Logistic Regression</SPAN></TD></TR></TBODY></TABLE>
+<TABLE 
+style="BORDER-TOP: #000000 0px solid; BORDER-RIGHT: #000000 0px solid; BORDER-BOTTOM: #000000 0px solid; BORDER-SPACING: 0px; BORDER-LEFT: #000000 0px solid" 
+cellSpacing=0 cellPadding=0 rules=none width="100%" frame=void>
+  <TBODY>
+  <TR>
+    <TD class="l usertext">The adjusted logistic regression examined 
+      whetherannual wellness visits were associated with beingup-to-date on 
+      breast cancer screening after accountingfor age, insurance type, and rural 
+      or urban residence.</TD></TR></TBODY></TABLE>
+<TABLE 
+style="BORDER-TOP: #000000 0px solid; BORDER-RIGHT: #000000 0px solid; BORDER-BOTTOM: #000000 0px solid; BORDER-SPACING: 0px; BORDER-LEFT: #000000 0px solid" 
+cellSpacing=0 cellPadding=0 rules=none width="100%" frame=void>
+  <TBODY>
+  <TR>
+    <TD class="l usertext">After adjustment, patients who completed an 
+      annualwellness visit had 1.55 times the odds of beingup-to-date on breast 
+      cancer screening compared withpatients who did not complete a wellness 
+      visit.</TD></TR></TBODY></TABLE>
+<TABLE 
+style="BORDER-TOP: #000000 0px solid; BORDER-RIGHT: #000000 0px solid; BORDER-BOTTOM: #000000 0px solid; BORDER-SPACING: 0px; BORDER-LEFT: #000000 0px solid" 
+cellSpacing=0 cellPadding=0 rules=none width="100%" frame=void>
+  <TBODY>
+  <TR>
+    <TD class="l usertext">The adjusted odds ratio was 1.55, with a 95% 
+      confidenceinterval of 1.00 to 2.41 and a p-value of 0.0498.This result was 
+      statistically significant, althoughit was very close to the 0.05 
+  cutoff.</TD></TR></TBODY></TABLE>
+<TABLE 
+style="BORDER-TOP: #000000 0px solid; BORDER-RIGHT: #000000 0px solid; BORDER-BOTTOM: #000000 0px solid; BORDER-SPACING: 0px; BORDER-LEFT: #000000 0px solid" 
+cellSpacing=0 cellPadding=0 rules=none width="100%" frame=void>
+  <TBODY>
+  <TR>
+    <TD class="l usertext">Age and insurance type were not 
+      statisticallysignificant predictors in this model.</TD></TR></TBODY></TABLE>
+<TABLE 
+style="BORDER-TOP: #000000 0px solid; BORDER-RIGHT: #000000 0px solid; BORDER-BOTTOM: #000000 0px solid; BORDER-SPACING: 0px; BORDER-LEFT: #000000 0px solid" 
+cellSpacing=0 cellPadding=0 rules=none width="100%" frame=void>
+  <TBODY>
+  <TR>
+    <TD class="l usertext">However, patients living in rural areas had 
+      lowerodds of being up-to-date on screening compared withurban patients (OR 
+      = 0.60, 95% CI: 0.39 to 0.92,p = 0.0189).</TD></TR></TBODY></TABLE>
+<TABLE 
+style="BORDER-TOP: #000000 0px solid; BORDER-RIGHT: #000000 0px solid; BORDER-BOTTOM: #000000 0px solid; BORDER-SPACING: 0px; BORDER-LEFT: #000000 0px solid" 
+cellSpacing=0 cellPadding=0 rules=none width="100%" frame=void>
+  <TBODY>
+  <TR>
+    <TD class="l usertext">These findings suggest that annual wellness 
+      visitsare positively associated with breast cancer screeningstatus. They 
+      also highlight the importance of lookingat geographic differences when 
+      planning improvementsin preventive care.</TD></TR></TBODY></TABLE>
+<TABLE 
+style="BORDER-TOP: #000000 0px solid; BORDER-RIGHT: #000000 0px solid; BORDER-BOTTOM: #000000 0px solid; BORDER-SPACING: 0px; BORDER-LEFT: #000000 0px solid" 
+cellSpacing=0 cellPadding=0 rules=none width="100%" frame=void>
+  <TBODY>
+  <TR>
+    <TD class="l usertext"><SPAN class=c 
+      style="FONT-SIZE: 14pt; FONT-WEIGHT: bold">Part 3: EHR Data Validity 
+      Assessment</SPAN></TD></TR></TBODY></TABLE>
+<TABLE 
+style="BORDER-TOP: #000000 0px solid; BORDER-RIGHT: #000000 0px solid; BORDER-BOTTOM: #000000 0px solid; BORDER-SPACING: 0px; BORDER-LEFT: #000000 0px solid" 
+cellSpacing=0 cellPadding=0 rules=none width="100%" frame=void>
+  <TBODY>
+  <TR>
+    <TD class="l usertext">Although EHR data are valuable for evaluating 
+      breast cancerscreening performance, the accuracy and completeness of 
+      theserecords can affect how reliable our findings are. Variablessuch as 
+      patient ID and age are likely to be recorded accuratelybecause they are 
+      routinely collected during patient registration.However, information such 
+      as insurance coverage, residentiallocation, annual wellness visit 
+      completion, screening status,and follow-up care may be outdated, 
+      incomplete, orinconsistently documented. For example, patients who 
+      receivewellness visits, mammograms, or follow-up care outside 
+      thehealthcare system may be incorrectly classified as not havingcompleted 
+      these services.</TD></TR></TBODY></TABLE>
+<TABLE 
+style="BORDER-TOP: #000000 0px solid; BORDER-RIGHT: #000000 0px solid; BORDER-BOTTOM: #000000 0px solid; BORDER-SPACING: 0px; BORDER-LEFT: #000000 0px solid" 
+cellSpacing=0 cellPadding=0 rules=none width="100%" frame=void>
+  <TBODY>
+  <TR>
+    <TD class="l usertext">This could introduce bias and affect the 
+      relationship weobserved between annual wellness visits and breast 
+      cancerscreening. Although our adjusted analysis found a 
+      statisticallysignificant association, incomplete documentation 
+      couldinfluence the results. The dataset also does not includeimportant 
+      details such as exact screening dates, mammographyresults, family history 
+      of breast cancer, transportationbarriers, or reasons for missed 
+      screenings. Having thisinformation would help us better understand the 
+      factorscontributing to screening differences.</TD></TR></TBODY></TABLE>
+<TABLE 
+style="BORDER-TOP: #000000 0px solid; BORDER-RIGHT: #000000 0px solid; BORDER-BOTTOM: #000000 0px solid; BORDER-SPACING: 0px; BORDER-LEFT: #000000 0px solid" 
+cellSpacing=0 cellPadding=0 rules=none width="100%" frame=void>
+  <TBODY>
+  <TR>
+    <TD class="l usertext">Missing mammography records from outside the 
+      healthcaresystem can affect both organizational quality reports andpatient 
+      care. If a patient completed a mammogram at anotherfacility but the record 
+      is unavailable in the EHR, theorganization may incorrectly classify that 
+      patient as overdue.This could make reported screening rates appear lower 
+      thanthey actually are.</TD></TR></TBODY></TABLE>
+<TABLE 
+style="BORDER-TOP: #000000 0px solid; BORDER-RIGHT: #000000 0px solid; BORDER-BOTTOM: #000000 0px solid; BORDER-SPACING: 0px; BORDER-LEFT: #000000 0px solid" 
+cellSpacing=0 cellPadding=0 rules=none width="100%" frame=void>
+  <TBODY>
+  <TR>
+    <TD class="l usertext">Without access to previous mammograms, providers 
+      may alsohave difficulty determining whether imaging findings arenew or 
+      have remained unchanged over time. This could leadto additional callbacks, 
+      unnecessary imaging studies,higher healthcare costs, and increased patient 
+      anxiety.More importantly, missing records or inaccurate reportingof 
+      abnormal findings could delay follow-up care, diagnosis,and 
+  treatment.</TD></TR></TBODY></TABLE>
+<TABLE 
+style="BORDER-TOP: #000000 0px solid; BORDER-RIGHT: #000000 0px solid; BORDER-BOTTOM: #000000 0px solid; BORDER-SPACING: 0px; BORDER-LEFT: #000000 0px solid" 
+cellSpacing=0 cellPadding=0 rules=none width="100%" frame=void>
+  <TBODY>
+  <TR>
+    <TD class="l usertext">The Harvard EHR case study demonstrates how 
+      problems withautomated reporting and communication of abnormal 
+      imagingfindings can contribute to delayed diagnosis and patientharm. This 
+      example shows why accurate documentation andreliable follow-up processes 
+      are essential for patient safety.</TD></TR></TBODY></TABLE>
+<TABLE 
+style="BORDER-TOP: #000000 0px solid; BORDER-RIGHT: #000000 0px solid; BORDER-BOTTOM: #000000 0px solid; BORDER-SPACING: 0px; BORDER-LEFT: #000000 0px solid" 
+cellSpacing=0 cellPadding=0 rules=none width="100%" frame=void>
+  <TBODY>
+  <TR>
+    <TD class="l usertext">Overall, our findings should be interpreted with 
+      caution.Some differences in reported screening rates may reflectgaps in 
+      EHR documentation rather than actual differencesin screening behavior. 
+      Improving interoperability, regularlyvalidating EHR data, and 
+      strengthening follow-up trackingcould help the organization produce more 
+      accurate qualityreports while reducing potential risks to 
+  patients.</TD></TR></TBODY></TABLE>
+<TABLE 
+style="BORDER-TOP: #000000 0px solid; BORDER-RIGHT: #000000 0px solid; BORDER-BOTTOM: #000000 0px solid; BORDER-SPACING: 0px; BORDER-LEFT: #000000 0px solid" 
+cellSpacing=0 cellPadding=0 rules=none width="100%" frame=void>
+  <TBODY>
+  <TR>
+    <TD class="l usertext"><SPAN class=c 
+      style="FONT-SIZE: 14pt; FONT-WEIGHT: bold">Part 4: Executive 
+      Recommendation</SPAN></TD></TR></TBODY></TABLE>
+<TABLE 
+style="BORDER-TOP: #000000 0px solid; BORDER-RIGHT: #000000 0px solid; BORDER-BOTTOM: #000000 0px solid; BORDER-SPACING: 0px; BORDER-LEFT: #000000 0px solid" 
+cellSpacing=0 cellPadding=0 rules=none width="100%" frame=void>
+  <TBODY>
+  <TR>
+    <TD class="l usertext"><SPAN class=c 
+      style="FONT-SIZE: 12pt; FONT-WEIGHT: bold">Summary of 
+  Findings</SPAN></TD></TR></TBODY></TABLE>
+<TABLE 
+style="BORDER-TOP: #000000 0px solid; BORDER-RIGHT: #000000 0px solid; BORDER-BOTTOM: #000000 0px solid; BORDER-SPACING: 0px; BORDER-LEFT: #000000 0px solid" 
+cellSpacing=0 cellPadding=0 rules=none width="100%" frame=void>
+  <TBODY>
+  <TR>
+    <TD class="l usertext">Breast cancer screening is an important quality 
+      improvementpriority because screening rates remain below 
+      organizationaltargets and vary across patient populations. Sprague et 
+      al.(2021) discussed barriers that rural patients may face whenaccessing 
+      breast cancer screening, including limited accessto healthcare providers. 
+      The Harvard EHR case study alsodemonstrated how reporting errors can 
+      contribute to delayeddiagnosis and patient harm.</TD></TR></TBODY></TABLE>
+<TABLE 
+style="BORDER-TOP: #000000 0px solid; BORDER-RIGHT: #000000 0px solid; BORDER-BOTTOM: #000000 0px solid; BORDER-SPACING: 0px; BORDER-LEFT: #000000 0px solid" 
+cellSpacing=0 cellPadding=0 rules=none width="100%" frame=void>
+  <TBODY>
+  <TR>
+    <TD class="l usertext">Our consulting team was asked to evaluate breast 
+      cancerscreening performance, identify potential disparities,and recommend 
+      strategies to improve healthcare qualityand patient 
+safety.</TD></TR></TBODY></TABLE>
+<TABLE 
+style="BORDER-TOP: #000000 0px solid; BORDER-RIGHT: #000000 0px solid; BORDER-BOTTOM: #000000 0px solid; BORDER-SPACING: 0px; BORDER-LEFT: #000000 0px solid" 
+cellSpacing=0 cellPadding=0 rules=none width="100%" frame=void>
+  <TBODY>
+  <TR>
+    <TD class="l usertext">Our research examined whether patients who 
+      completed anannual wellness visit had higher odds of being up-to-dateon 
+      breast cancer screening after adjusting for age,insurance type, and rural 
+      or urban residence.</TD></TR></TBODY></TABLE>
+<TABLE 
+style="BORDER-TOP: #000000 0px solid; BORDER-RIGHT: #000000 0px solid; BORDER-BOTTOM: #000000 0px solid; BORDER-SPACING: 0px; BORDER-LEFT: #000000 0px solid" 
+cellSpacing=0 cellPadding=0 rules=none width="100%" frame=void>
+  <TBODY>
+  <TR>
+    <TD 
+      class="l usertext">Of&nbsp;the&nbsp;500&nbsp;patients&nbsp;included&nbsp;in&nbsp;our&nbsp;analysis,&nbsp;76.4 
+      ere&nbsp;up-to-date&nbsp;on&nbsp;breast&nbsp;cancer&nbsp;screening.&nbsp;Patientswho&nbsp;completed&nbsp;an&nbsp;annual&nbsp;wellness&nbsp;visit&nbsp;had&nbsp;a&nbsp;higherscreening&nbsp;rate&nbsp;(78.8%)&nbsp;than&nbsp;those&nbsp;who&nbsp;did&nbsp;not&nbsp;(71.2%).</TD></TR></TBODY></TABLE>
+<TABLE 
+style="BORDER-TOP: #000000 0px solid; BORDER-RIGHT: #000000 0px solid; BORDER-BOTTOM: #000000 0px solid; BORDER-SPACING: 0px; BORDER-LEFT: #000000 0px solid" 
+cellSpacing=0 cellPadding=0 rules=none width="100%" frame=void>
+  <TBODY>
+  <TR>
+    <TD class="l usertext">After adjusting for other variables, patients 
+      whocompleted a wellness visit had approximately 55.3igher odds of being 
+      up-to-date on screening(OR = 1.553, p = 0.0498).</TD></TR></TBODY></TABLE>
+<TABLE 
+style="BORDER-TOP: #000000 0px solid; BORDER-RIGHT: #000000 0px solid; BORDER-BOTTOM: #000000 0px solid; BORDER-SPACING: 0px; BORDER-LEFT: #000000 0px solid" 
+cellSpacing=0 cellPadding=0 rules=none width="100%" frame=void>
+  <TBODY>
+  <TR>
+    <TD class="l usertext">We also found that rural patients had 
+      approximately40.3% lower odds of being up-to-date on screeningcompared 
+      with urban patients (OR = 0.597, p = 0.0189).Age and insurance type were 
+      not statistically significant.</TD></TR></TBODY></TABLE>
+<TABLE 
+style="BORDER-TOP: #000000 0px solid; BORDER-RIGHT: #000000 0px solid; BORDER-BOTTOM: #000000 0px solid; BORDER-SPACING: 0px; BORDER-LEFT: #000000 0px solid" 
+cellSpacing=0 cellPadding=0 rules=none width="100%" frame=void>
+  <TBODY>
+  <TR>
+    <TD class="l usertext">Although these findings suggest that annual 
+      wellnessvisits may provide an opportunity to encourage screening,some 
+      limitations should be considered. Patients mayhave received screening or 
+      follow-up care outside thehealthcare system without that information 
+      beingdocumented in the EHR.</TD></TR></TBODY></TABLE>
+<TABLE 
+style="BORDER-TOP: #000000 0px solid; BORDER-RIGHT: #000000 0px solid; BORDER-BOTTOM: #000000 0px solid; BORDER-SPACING: 0px; BORDER-LEFT: #000000 0px solid" 
+cellSpacing=0 cellPadding=0 rules=none width="100%" frame=void>
+  <TBODY>
+  <TR>
+    <TD class="l usertext">As a result, reported screening rates may not 
+      fullyreflect actual screening completion. The associationbetween annual 
+      wellness visits and screening was alsoclose to the statistical 
+      significance threshold.Therefore, we cannot conclude that completing 
+      awellness visit directly causes better screening 
+outcomes.</TD></TR></TBODY></TABLE>
+<TABLE 
+style="BORDER-TOP: #000000 0px solid; BORDER-RIGHT: #000000 0px solid; BORDER-BOTTOM: #000000 0px solid; BORDER-SPACING: 0px; BORDER-LEFT: #000000 0px solid" 
+cellSpacing=0 cellPadding=0 rules=none width="100%" frame=void>
+  <TBODY>
+  <TR>
+    <TD class="l usertext"><SPAN class=c 
+      style="FONT-SIZE: 12pt; FONT-WEIGHT: bold">Recommended 
+    Interventions</SPAN></TD></TR></TBODY></TABLE>
+<TABLE 
+style="BORDER-TOP: #000000 0px solid; BORDER-RIGHT: #000000 0px solid; BORDER-BOTTOM: #000000 0px solid; BORDER-SPACING: 0px; BORDER-LEFT: #000000 0px solid" 
+cellSpacing=0 cellPadding=0 rules=none width="100%" frame=void>
+  <TBODY>
+  <TR>
+    <TD class="l usertext"><SPAN class=c style="FONT-WEIGHT: bold">1. 
+      Implement Automated Preventive Care Reminders</SPAN></TD></TR></TBODY></TABLE>
+<TABLE 
+style="BORDER-TOP: #000000 0px solid; BORDER-RIGHT: #000000 0px solid; BORDER-BOTTOM: #000000 0px solid; BORDER-SPACING: 0px; BORDER-LEFT: #000000 0px solid" 
+cellSpacing=0 cellPadding=0 rules=none width="100%" frame=void>
+  <TBODY>
+  <TR>
+    <TD class="l usertext">The organization should use its EHR system to 
+      identifypatients who are overdue for annual wellness visitsor breast 
+      cancer screening and send reminders throughtext messages, phone calls, or 
+      patient portals.</TD></TR></TBODY></TABLE>
+<TABLE 
+style="BORDER-TOP: #000000 0px solid; BORDER-RIGHT: #000000 0px solid; BORDER-BOTTOM: #000000 0px solid; BORDER-SPACING: 0px; BORDER-LEFT: #000000 0px solid" 
+cellSpacing=0 cellPadding=0 rules=none width="100%" frame=void>
+  <TBODY>
+  <TR>
+    <TD class="l usertext">Our findings showed that patients who completed 
+      anannual wellness visit had higher odds of beingup-to-date on breast 
+      cancer screening. The CommunityPreventive Services Task Force also 
+      recommends patientreminders as an effective strategy for increasingbreast 
+      cancer screening participation.</TD></TR></TBODY></TABLE>
+<TABLE 
+style="BORDER-TOP: #000000 0px solid; BORDER-RIGHT: #000000 0px solid; BORDER-BOTTOM: #000000 0px solid; BORDER-SPACING: 0px; BORDER-LEFT: #000000 0px solid" 
+cellSpacing=0 cellPadding=0 rules=none width="100%" frame=void>
+  <TBODY>
+  <TR>
+    <TD class="l usertext">This intervention could encourage patients to 
+      staycurrent with preventive care and reduce missedscreening 
+    opportunities.</TD></TR></TBODY></TABLE>
+<TABLE 
+style="BORDER-TOP: #000000 0px solid; BORDER-RIGHT: #000000 0px solid; BORDER-BOTTOM: #000000 0px solid; BORDER-SPACING: 0px; BORDER-LEFT: #000000 0px solid" 
+cellSpacing=0 cellPadding=0 rules=none width="100%" frame=void>
+  <TBODY>
+  <TR>
+    <TD class="l usertext"><SPAN class=c style="FONT-WEIGHT: bold">2. 
+      Incorporate Breast Cancer Screening AssessmentsInto Annual Wellness 
+      Visits</SPAN></TD></TR></TBODY></TABLE>
+<TABLE 
+style="BORDER-TOP: #000000 0px solid; BORDER-RIGHT: #000000 0px solid; BORDER-BOTTOM: #000000 0px solid; BORDER-SPACING: 0px; BORDER-LEFT: #000000 0px solid" 
+cellSpacing=0 cellPadding=0 rules=none width="100%" frame=void>
+  <TBODY>
+  <TR>
+    <TD class="l usertext">Annual wellness visits provide an opportunity 
+      forhealthcare providers to review screening history,discuss patient 
+      concerns, and recommend mammogramswhen needed.</TD></TR></TBODY></TABLE>
+<TABLE 
+style="BORDER-TOP: #000000 0px solid; BORDER-RIGHT: #000000 0px solid; BORDER-BOTTOM: #000000 0px solid; BORDER-SPACING: 0px; BORDER-LEFT: #000000 0px solid" 
+cellSpacing=0 cellPadding=0 rules=none width="100%" frame=void>
+  <TBODY>
+  <TR>
+    <TD class="l usertext">Our analysis showed that 78.8% of patients 
+      whocompleted a wellness visit were up-to-date onscreening, compared with 
+      71.2% of patients whodid not complete a wellness 
+visit.</TD></TR></TBODY></TABLE>
+<TABLE 
+style="BORDER-TOP: #000000 0px solid; BORDER-RIGHT: #000000 0px solid; BORDER-BOTTOM: #000000 0px solid; BORDER-SPACING: 0px; BORDER-LEFT: #000000 0px solid" 
+cellSpacing=0 cellPadding=0 rules=none width="100%" frame=void>
+  <TBODY>
+  <TR>
+    <TD class="l usertext">Sprague et al. (2021) also discussed the 
+      importanceof primary care access in breast cancer screening.Making 
+      screening assessments a routine part ofwellness visits could help identify 
+      overdue patientsand improve coordination between primary careproviders and 
+      imaging departments.</TD></TR></TBODY></TABLE>
+<TABLE 
+style="BORDER-TOP: #000000 0px solid; BORDER-RIGHT: #000000 0px solid; BORDER-BOTTOM: #000000 0px solid; BORDER-SPACING: 0px; BORDER-LEFT: #000000 0px solid" 
+cellSpacing=0 cellPadding=0 rules=none width="100%" frame=void>
+  <TBODY>
+  <TR>
+    <TD class="l usertext"><SPAN class=c style="FONT-WEIGHT: bold">3. Provide 
+      Patient Navigation Servicesfor Rural 
+Populations</SPAN></TD></TR></TBODY></TABLE>
+<TABLE 
+style="BORDER-TOP: #000000 0px solid; BORDER-RIGHT: #000000 0px solid; BORDER-BOTTOM: #000000 0px solid; BORDER-SPACING: 0px; BORDER-LEFT: #000000 0px solid" 
+cellSpacing=0 cellPadding=0 rules=none width="100%" frame=void>
+  <TBODY>
+  <TR>
+    <TD class="l usertext">Our analysis found that rural patients had 
+      approximately40.3% lower adjusted odds of being up-to-date onbreast cancer 
+      screening compared with urban patients.</TD></TR></TBODY></TABLE>
+<TABLE 
+style="BORDER-TOP: #000000 0px solid; BORDER-RIGHT: #000000 0px solid; BORDER-BOTTOM: #000000 0px solid; BORDER-SPACING: 0px; BORDER-LEFT: #000000 0px solid" 
+cellSpacing=0 cellPadding=0 rules=none width="100%" frame=void>
+  <TBODY>
+  <TR>
+    <TD class="l usertext">As discussed by Sprague et al. (2021), 
+      patientsliving in rural areas may face additional challengeswhen accessing 
+      healthcare services.</TD></TR></TBODY></TABLE>
+<TABLE 
+style="BORDER-TOP: #000000 0px solid; BORDER-RIGHT: #000000 0px solid; BORDER-BOTTOM: #000000 0px solid; BORDER-SPACING: 0px; BORDER-LEFT: #000000 0px solid" 
+cellSpacing=0 cellPadding=0 rules=none width="100%" frame=void>
+  <TBODY>
+  <TR>
+    <TD class="l usertext">The organization should consider providing 
+      patientnavigation services to assist with schedulingmammograms, arranging 
+      transportation, addressinginsurance concerns, and completing follow-up 
+      care.</TD></TR></TBODY></TABLE>
+<TABLE 
+style="BORDER-TOP: #000000 0px solid; BORDER-RIGHT: #000000 0px solid; BORDER-BOTTOM: #000000 0px solid; BORDER-SPACING: 0px; BORDER-LEFT: #000000 0px solid" 
+cellSpacing=0 cellPadding=0 rules=none width="100%" frame=void>
+  <TBODY>
+  <TR>
+    <TD class="l usertext">This approach could improve access to 
+      preventiveservices and help reduce screening disparitiesbetween rural and 
+      urban populations.</TD></TR></TBODY></TABLE>
+<TABLE 
+style="BORDER-TOP: #000000 0px solid; BORDER-RIGHT: #000000 0px solid; BORDER-BOTTOM: #000000 0px solid; BORDER-SPACING: 0px; BORDER-LEFT: #000000 0px solid" 
+cellSpacing=0 cellPadding=0 rules=none width="100%" frame=void>
+  <TBODY>
+  <TR>
+    <TD class="l usertext"><SPAN class=c 
+      style="FONT-SIZE: 12pt; FONT-WEIGHT: bold">Data Infrastructure 
+      Recommendations</SPAN></TD></TR></TBODY></TABLE>
+<TABLE 
+style="BORDER-TOP: #000000 0px solid; BORDER-RIGHT: #000000 0px solid; BORDER-BOTTOM: #000000 0px solid; BORDER-SPACING: 0px; BORDER-LEFT: #000000 0px solid" 
+cellSpacing=0 cellPadding=0 rules=none width="100%" frame=void>
+  <TBODY>
+  <TR>
+    <TD class="l usertext"><SPAN class=c style="FONT-WEIGHT: bold">1. Improve 
+      EHR Interoperability and Data Validation</SPAN></TD></TR></TBODY></TABLE>
+<TABLE 
+style="BORDER-TOP: #000000 0px solid; BORDER-RIGHT: #000000 0px solid; BORDER-BOTTOM: #000000 0px solid; BORDER-SPACING: 0px; BORDER-LEFT: #000000 0px solid" 
+cellSpacing=0 cellPadding=0 rules=none width="100%" frame=void>
+  <TBODY>
+  <TR>
+    <TD class="l usertext">The organization should strengthen its 
+      HealthInformation Exchange capabilities so providerscan access mammography 
+      records and preventivecare information from outside healthcare 
+    facilities.</TD></TR></TBODY></TABLE>
+<TABLE 
+style="BORDER-TOP: #000000 0px solid; BORDER-RIGHT: #000000 0px solid; BORDER-BOTTOM: #000000 0px solid; BORDER-SPACING: 0px; BORDER-LEFT: #000000 0px solid" 
+cellSpacing=0 cellPadding=0 rules=none width="100%" frame=void>
+  <TBODY>
+  <TR>
+    <TD class="l usertext">Regular data quality assessments should alsobe 
+      conducted to identify missing records,outdated information, and 
+      inconsistenciesin screening status.</TD></TR></TBODY></TABLE>
+<TABLE 
+style="BORDER-TOP: #000000 0px solid; BORDER-RIGHT: #000000 0px solid; BORDER-BOTTOM: #000000 0px solid; BORDER-SPACING: 0px; BORDER-LEFT: #000000 0px solid" 
+cellSpacing=0 cellPadding=0 rules=none width="100%" frame=void>
+  <TBODY>
+  <TR>
+    <TD class="l usertext">Having more complete and accurate patient 
+      recordscould help reduce unnecessary imaging and allowleadership to better 
+      determine whether differencesin screening rates reflect actual 
+      healthcaredisparities or gaps in EHR documentation.</TD></TR></TBODY></TABLE>
+<TABLE 
+style="BORDER-TOP: #000000 0px solid; BORDER-RIGHT: #000000 0px solid; BORDER-BOTTOM: #000000 0px solid; BORDER-SPACING: 0px; BORDER-LEFT: #000000 0px solid" 
+cellSpacing=0 cellPadding=0 rules=none width="100%" frame=void>
+  <TBODY>
+  <TR>
+    <TD class="l usertext"><SPAN class=c style="FONT-WEIGHT: bold">2. Develop 
+      a Centralized Quality Monitoring Dashboard</SPAN></TD></TR></TBODY></TABLE>
+<TABLE 
+style="BORDER-TOP: #000000 0px solid; BORDER-RIGHT: #000000 0px solid; BORDER-BOTTOM: #000000 0px solid; BORDER-SPACING: 0px; BORDER-LEFT: #000000 0px solid" 
+cellSpacing=0 cellPadding=0 rules=none width="100%" frame=void>
+  <TBODY>
+  <TR>
+    <TD class="l usertext">The organization should develop a 
+      centralizeddashboard that allows leadership to monitorbreast cancer 
+      screening rates, annual wellnessvisit completion, missed screening 
+      opportunities,and follow-up care.</TD></TR></TBODY></TABLE>
+<TABLE 
+style="BORDER-TOP: #000000 0px solid; BORDER-RIGHT: #000000 0px solid; BORDER-BOTTOM: #000000 0px solid; BORDER-SPACING: 0px; BORDER-LEFT: #000000 0px solid" 
+cellSpacing=0 cellPadding=0 rules=none width="100%" frame=void>
+  <TBODY>
+  <TR>
+    <TD class="l usertext">The dashboard should allow users to 
+      compareperformance across clinics, insurance types,and rural and urban 
+      populations.</TD></TR></TBODY></TABLE>
+<TABLE 
+style="BORDER-TOP: #000000 0px solid; BORDER-RIGHT: #000000 0px solid; BORDER-BOTTOM: #000000 0px solid; BORDER-SPACING: 0px; BORDER-LEFT: #000000 0px solid" 
+cellSpacing=0 cellPadding=0 rules=none width="100%" frame=void>
+  <TBODY>
+  <TR>
+    <TD class="l usertext">Since our findings showed lower screening oddsamong 
+      rural patients, this information couldhelp leadership identify populations 
+      that needadditional support and allocate resourcesmore 
+  effectively.</TD></TR></TBODY></TABLE>
+<TABLE 
+style="BORDER-TOP: #000000 0px solid; BORDER-RIGHT: #000000 0px solid; BORDER-BOTTOM: #000000 0px solid; BORDER-SPACING: 0px; BORDER-LEFT: #000000 0px solid" 
+cellSpacing=0 cellPadding=0 rules=none width="100%" frame=void>
+  <TBODY>
+  <TR>
+    <TD class="l usertext">Automated alerts and follow-up tracking shouldalso 
+      be incorporated to ensure abnormal imagingresults are addressed in a 
+      timely manner.</TD></TR></TBODY></TABLE>
+<TABLE 
+style="BORDER-TOP: #000000 0px solid; BORDER-RIGHT: #000000 0px solid; BORDER-BOTTOM: #000000 0px solid; BORDER-SPACING: 0px; BORDER-LEFT: #000000 0px solid" 
+cellSpacing=0 cellPadding=0 rules=none width="100%" frame=void>
+  <TBODY>
+  <TR>
+    <TD class="l usertext">This would support better decision-making,improve 
+      care coordination, and reduce potentialrisks to patient 
+  safety.</TD></TR></TBODY></TABLE>
+<TABLE 
+style="BORDER-TOP: #000000 0px solid; BORDER-RIGHT: #000000 0px solid; BORDER-BOTTOM: #000000 0px solid; BORDER-SPACING: 0px; BORDER-LEFT: #000000 0px solid" 
+cellSpacing=0 cellPadding=0 rules=none width="100%" frame=void>
+  <TBODY>
+  <TR>
+    <TD class="l usertext"><SPAN class=c 
+      style="FONT-SIZE: 12pt; FONT-WEIGHT: bold">Measuring Success Over the Next 
+      Year</SPAN></TD></TR></TBODY></TABLE>
+<TABLE 
+style="BORDER-TOP: #000000 0px solid; BORDER-RIGHT: #000000 0px solid; BORDER-BOTTOM: #000000 0px solid; BORDER-SPACING: 0px; BORDER-LEFT: #000000 0px solid" 
+cellSpacing=0 cellPadding=0 rules=none width="100%" frame=void>
+  <TBODY>
+  <TR>
+    <TD class="l usertext"><SPAN class=c style="FONT-WEIGHT: bold">Metric 1: 
+      Breast Cancer Screening Completion Rate</SPAN></TD></TR></TBODY></TABLE>
+<TABLE 
+style="BORDER-TOP: #000000 0px solid; BORDER-RIGHT: #000000 0px solid; BORDER-BOTTOM: #000000 0px solid; BORDER-SPACING: 0px; BORDER-LEFT: #000000 0px solid" 
+cellSpacing=0 cellPadding=0 rules=none width="100%" frame=void>
+  <TBODY>
+  <TR>
+    <TD class="l usertext">Why it matters:Overall screening completion is the 
+      organization'sprimary quality improvement goal. Our analysis foundthat 
+      76.4% of eligible patients were up-to-dateon screening, indicating room 
+      for improvement.</TD></TR></TBODY></TABLE>
+<TABLE 
+style="BORDER-TOP: #000000 0px solid; BORDER-RIGHT: #000000 0px solid; BORDER-BOTTOM: #000000 0px solid; BORDER-SPACING: 0px; BORDER-LEFT: #000000 0px solid" 
+cellSpacing=0 cellPadding=0 rules=none width="100%" frame=void>
+  <TBODY>
+  <TR>
+    <TD class="l usertext">Desired direction: Increase.</TD></TR></TBODY></TABLE>
+<TABLE 
+style="BORDER-TOP: #000000 0px solid; BORDER-RIGHT: #000000 0px solid; BORDER-BOTTOM: #000000 0px solid; BORDER-SPACING: 0px; BORDER-LEFT: #000000 0px solid" 
+cellSpacing=0 cellPadding=0 rules=none width="100%" frame=void>
+  <TBODY>
+  <TR>
+    <TD class="l usertext"><SPAN class=c style="FONT-WEIGHT: bold">Metric 2: 
+      Rural Breast Cancer Screening Rate</SPAN></TD></TR></TBODY></TABLE>
+<TABLE 
+style="BORDER-TOP: #000000 0px solid; BORDER-RIGHT: #000000 0px solid; BORDER-BOTTOM: #000000 0px solid; BORDER-SPACING: 0px; BORDER-LEFT: #000000 0px solid" 
+cellSpacing=0 cellPadding=0 rules=none width="100%" frame=void>
+  <TBODY>
+  <TR>
+    <TD class="l usertext">Why it matters:Rural patients had approximately 
+      40.3% loweradjusted odds of being up-to-date on screeningcompared with 
+      urban patients.</TD></TR></TBODY></TABLE>
+<TABLE 
+style="BORDER-TOP: #000000 0px solid; BORDER-RIGHT: #000000 0px solid; BORDER-BOTTOM: #000000 0px solid; BORDER-SPACING: 0px; BORDER-LEFT: #000000 0px solid" 
+cellSpacing=0 cellPadding=0 rules=none width="100%" frame=void>
+  <TBODY>
+  <TR>
+    <TD class="l usertext">Tracking this metric will help determine 
+      whetherpatient navigation and outreach efforts arereducing geographic 
+      screening disparities.</TD></TR></TBODY></TABLE>
+<TABLE 
+style="BORDER-TOP: #000000 0px solid; BORDER-RIGHT: #000000 0px solid; BORDER-BOTTOM: #000000 0px solid; BORDER-SPACING: 0px; BORDER-LEFT: #000000 0px solid" 
+cellSpacing=0 cellPadding=0 rules=none width="100%" frame=void>
+  <TBODY>
+  <TR>
+    <TD class="l usertext">Desired direction: Increase.</TD></TR></TBODY></TABLE>
+<TABLE 
+style="BORDER-TOP: #000000 0px solid; BORDER-RIGHT: #000000 0px solid; BORDER-BOTTOM: #000000 0px solid; BORDER-SPACING: 0px; BORDER-LEFT: #000000 0px solid" 
+cellSpacing=0 cellPadding=0 rules=none width="100%" frame=void>
+  <TBODY>
+  <TR>
+    <TD class="l usertext"><SPAN class=c style="FONT-WEIGHT: bold">Metric 3: 
+      Abnormal Screening Follow-Up Completion Rate</SPAN></TD></TR></TBODY></TABLE>
+<TABLE 
+style="BORDER-TOP: #000000 0px solid; BORDER-RIGHT: #000000 0px solid; BORDER-BOTTOM: #000000 0px solid; BORDER-SPACING: 0px; BORDER-LEFT: #000000 0px solid" 
+cellSpacing=0 cellPadding=0 rules=none width="100%" frame=void>
+  <TBODY>
+  <TR>
+    <TD class="l usertext">Why it matters:The Harvard EHR case study 
+      demonstrated howmissed or delayed follow-up can contributeto patient 
+    harm.</TD></TR></TBODY></TABLE>
+<TABLE 
+style="BORDER-TOP: #000000 0px solid; BORDER-RIGHT: #000000 0px solid; BORDER-BOTTOM: #000000 0px solid; BORDER-SPACING: 0px; BORDER-LEFT: #000000 0px solid" 
+cellSpacing=0 cellPadding=0 rules=none width="100%" frame=void>
+  <TBODY>
+  <TR>
+    <TD class="l usertext">Monitoring timely completion of 
+      recommendedfollow-up after abnormal findings can helpimprove patient 
+      safety, strengthen carecoordination, and identify gaps in dataexchange or 
+      communication processes.</TD></TR></TBODY></TABLE>
+<TABLE 
+style="BORDER-TOP: #000000 0px solid; BORDER-RIGHT: #000000 0px solid; BORDER-BOTTOM: #000000 0px solid; BORDER-SPACING: 0px; BORDER-LEFT: #000000 0px solid" 
+cellSpacing=0 cellPadding=0 rules=none width="100%" frame=void>
+  <TBODY>
+  <TR>
+    <TD class="l usertext">Desired direction: Increase.</TD></TR></TBODY></TABLE>
+<TABLE 
+style="BORDER-TOP: #000000 0px solid; BORDER-RIGHT: #000000 0px solid; BORDER-BOTTOM: #000000 0px solid; BORDER-SPACING: 0px; BORDER-LEFT: #000000 0px solid" 
+cellSpacing=0 cellPadding=0 rules=none width="100%" frame=void>
+  <TBODY>
+  <TR>
+    <TD class="l usertext"><SPAN class=c 
+      style="FONT-SIZE: 12pt; FONT-WEIGHT: bold">Final Executive 
+      Recommendation</SPAN></TD></TR></TBODY></TABLE>
+<TABLE 
+style="BORDER-TOP: #000000 0px solid; BORDER-RIGHT: #000000 0px solid; BORDER-BOTTOM: #000000 0px solid; BORDER-SPACING: 0px; BORDER-LEFT: #000000 0px solid" 
+cellSpacing=0 cellPadding=0 rules=none width="100%" frame=void>
+  <TBODY>
+  <TR>
+    <TD class="l usertext">Based on our findings, we recommend that 
+      theorganization strengthen preventive care outreach,incorporate breast 
+      cancer screening assessmentsinto annual wellness visits, and expand 
+      patientnavigation services for rural populations. According to the 
+      reading,research has also shown that rural patients face barriers suchas 
+      limited access to healthcare providers, transportationchallenges, and 
+      longer travel distances, which can negativelyaffect breast cancer outcomes 
+      (Sprague et al., 2021).</TD></TR></TBODY></TABLE>
+<TABLE 
+style="BORDER-TOP: #000000 0px solid; BORDER-RIGHT: #000000 0px solid; BORDER-BOTTOM: #000000 0px solid; BORDER-SPACING: 0px; BORDER-LEFT: #000000 0px solid" 
+cellSpacing=0 cellPadding=0 rules=none width="100%" frame=void>
+  <TBODY>
+  <TR>
+    <TD class="l usertext">At the same time, improving EHR interoperabilityand 
+      implementing a centralized quality monitoringdashboard would help 
+      leadership track screeningperformance more accurately and identify 
+      patientswho may need additional support.</TD></TR></TBODY></TABLE>
+<TABLE 
+style="BORDER-TOP: #000000 0px solid; BORDER-RIGHT: #000000 0px solid; BORDER-BOTTOM: #000000 0px solid; BORDER-SPACING: 0px; BORDER-LEFT: #000000 0px solid" 
+cellSpacing=0 cellPadding=0 rules=none width="100%" frame=void>
+  <TBODY>
+  <TR>
+    <TD class="l usertext">These strategies should be evaluated over thenext 
+      year using screening completion rates,rural screening performance, and 
+      timelyfollow-up after abnormal findings.</TD></TR></TBODY></TABLE>
+<TABLE 
+style="BORDER-TOP: #000000 0px solid; BORDER-RIGHT: #000000 0px solid; BORDER-BOTTOM: #000000 0px solid; BORDER-SPACING: 0px; BORDER-LEFT: #000000 0px solid" 
+cellSpacing=0 cellPadding=0 rules=none width="100%" frame=void>
+  <TBODY>
+  <TR>
+    <TD class="l usertext">By implementing these improvements and 
+      monitoringscreening and follow-up rates over the next year,the 
+      organization can evaluate their effectivenessand make adjustments as 
+      needed. Investing in theseinitiatives would support earlier detection, 
+      improvecare coordination, reduce healthcare disparities,and strengthen the 
+      overall quality and safety ofpatient care. Overall, our recommendations 
+      focus on improvingscreening participation while also strengtheningthe 
+      accuracy of healthcare data and protectingpatient 
+safety.</TD></TR></TBODY></TABLE>
+<TABLE 
+style="BORDER-TOP: #000000 0px solid; BORDER-RIGHT: #000000 0px solid; BORDER-BOTTOM: #000000 0px solid; BORDER-SPACING: 0px; BORDER-LEFT: #000000 0px solid" 
+cellSpacing=0 cellPadding=0 rules=none width="100%" frame=void>
+  <TBODY>
+  <TR>
+    <TD class="l usertext"><SPAN class=c 
+      style="FONT-SIZE: 14pt; FONT-WEIGHT: bold">Part 5: AI 
+  Evaluation</SPAN></TD></TR></TBODY></TABLE>
+<TABLE 
+style="BORDER-TOP: #000000 0px solid; BORDER-RIGHT: #000000 0px solid; BORDER-BOTTOM: #000000 0px solid; BORDER-SPACING: 0px; BORDER-LEFT: #000000 0px solid" 
+cellSpacing=0 cellPadding=0 rules=none width="100%" frame=void>
+  <TBODY>
+  <TR>
+    <TD class="l usertext">For this project, we used Microsoft Copilot to help 
+      organizeour SAS analysis and improve the clarity of our report.We selected 
+      Copilot because it was accessible, easy to use,and helpful for explaining 
+      technical information in a waythat was easier to understand. Compared with 
+      other AIplatforms discussed in class, such as ChatGPT and Claude,Copilot 
+      seemed like a practical option for supportingour SAS programming and 
+      healthcare informatics project.</TD></TR></TBODY></TABLE>
+<TABLE 
+style="BORDER-TOP: #000000 0px solid; BORDER-RIGHT: #000000 0px solid; BORDER-BOTTOM: #000000 0px solid; BORDER-SPACING: 0px; BORDER-LEFT: #000000 0px solid" 
+cellSpacing=0 cellPadding=0 rules=none width="100%" frame=void>
+  <TBODY>
+  <TR>
+    <TD class="l usertext">One of the things Copilot did well was helping us 
+      understandhow to organize the SAS code, create descriptive tables,generate 
+      graphs, and run logistic regression models.It was also useful when 
+      interpreting odds ratios,confidence intervals, and p-values. This helped 
+      usconnect the statistical results to our research questionand explain the 
+      findings in a way that would beunderstandable to healthcare 
+  leadership.</TD></TR></TBODY></TABLE>
+<TABLE 
+style="BORDER-TOP: #000000 0px solid; BORDER-RIGHT: #000000 0px solid; BORDER-BOTTOM: #000000 0px solid; BORDER-SPACING: 0px; BORDER-LEFT: #000000 0px solid" 
+cellSpacing=0 cellPadding=0 rules=none width="100%" frame=void>
+  <TBODY>
+  <TR>
+    <TD class="l usertext">However, we also noticed some limitations. Not 
+      everysuggestion worked correctly the first time. For example,we 
+      experienced errors when trying to create the ODS HTMLreport in SAS 
+      OnDemand for Academics. Some formattingsuggestions also caused problems 
+      with how the textappeared in the final output. We had to review theSAS 
+      log, identify the errors, and make adjustments.</TD></TR></TBODY></TABLE>
+<TABLE 
+style="BORDER-TOP: #000000 0px solid; BORDER-RIGHT: #000000 0px solid; BORDER-BOTTOM: #000000 0px solid; BORDER-SPACING: 0px; BORDER-LEFT: #000000 0px solid" 
+cellSpacing=0 cellPadding=0 rules=none width="100%" frame=void>
+  <TBODY>
+  <TR>
+    <TD class="l usertext">Another important limitation was that Copilot 
+      couldhelp interpret statistical results, but the informationstill needed 
+      to be verified against the actual SAS output.We checked the odds ratios, 
+      confidence intervals,p-values, and screening percentages to make surethe 
+      interpretations matched our analysis.</TD></TR></TBODY></TABLE>
+<TABLE 
+style="BORDER-TOP: #000000 0px solid; BORDER-RIGHT: #000000 0px solid; BORDER-BOTTOM: #000000 0px solid; BORDER-SPACING: 0px; BORDER-LEFT: #000000 0px solid" 
+cellSpacing=0 cellPadding=0 rules=none width="100%" frame=void>
+  <TBODY>
+  <TR>
+    <TD class="l usertext">We also had to review the recommendations to 
+      makesure they were supported by the assigned readingsand appropriate for 
+      the Chief Quality Officer andQuality Improvement Committee. AI can 
+      generateuseful suggestions, but it does not always havethe complete 
+      context of the organization or thelimitations of the available EHR 
+  data.</TD></TR></TBODY></TABLE>
+<TABLE 
+style="BORDER-TOP: #000000 0px solid; BORDER-RIGHT: #000000 0px solid; BORDER-BOTTOM: #000000 0px solid; BORDER-SPACING: 0px; BORDER-LEFT: #000000 0px solid" 
+cellSpacing=0 cellPadding=0 rules=none width="100%" frame=void>
+  <TBODY>
+  <TR>
+    <TD class="l usertext">Overall, we found Copilot helpful as a learning 
+      andwriting tool, especially for understanding SASprogramming and 
+      organizing a professional report.At the same time, this experience 
+      reminded us thatAI-generated information should not be acceptedwithout 
+      verification. We believe Copilot was usefulfor developing an initial 
+      draft, but human reviewwas necessary to ensure the final 
+      recommendationswere accurate, realistic, and appropriate forhealthcare 
+      leadership.</TD></TR></TBODY></TABLE></BODY></HTML>
