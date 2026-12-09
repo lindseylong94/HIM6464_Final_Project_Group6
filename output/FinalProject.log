@@ -1,0 +1,1152 @@
+NOTE: Copyright (c) 2025 by SAS Institute Inc., Cary, NC, USA.
+NOTE: SAS (r) Proprietary Software 9.4 (TS1M9)
+      Licensed to UNIV OF CENTRAL FL, BOARD OF TRUSTEES - T&R - SFA, Site 70140745.
+NOTE: This session is executing on the X64_DSRV+  platform.
+
+
+
+NOTE: Analytical products:
+
+      SAS/STAT 15.4
+      SAS/ETS 15.4
+      SAS/OR 15.4
+      SAS/IML 15.4
+      SAS/QC 15.4
+
+NOTE: Additional host information:
+
+ X64_DSRV+ WIN 10.0.26100  Server
+
+NOTE: SAS initialization used:
+      real time           1.74 seconds
+      cpu time            1.26 seconds
+
+1    /*************************************************************************/
+2    /* HIM 6464C FINAL PROJECT                                               */
+3    /* Evidence-Based Quality Improvement Analytics Project                  */
+4    /*************************************************************************/
+5
+6    /* Names: Chi Vo, Hannah Retamero Cid, Lindsey Long */
+7    /* Group #: INSERT GROUP NUMBER */
+8    /* GitHub URL: INSERT GITHUB URL */
+9
+10   /* Research Question:
+11   Among patients eligible for breast cancer screening, is completing
+12   an annual wellness visit associated with higher odds of being
+13   up-to-date on breast cancer screening after adjusting for age,
+14   insurance type, and rural or urban residence?
+15   */
+16
+17   /*************************************************************************/
+18   /* LIBNAME STATEMENT                                                     */
+19   /*************************************************************************/
+20
+21   libname final "\\net.ucf.edu\cst\userfolderslabs\li302647\Desktop\HIM6464_Final_Project";
+NOTE: Libref FINAL was successfully assigned as follows:
+      Engine:        V9
+      Physical Name: \\net.ucf.edu\cst\userfolderslabs\li302647\Desktop\HIM6464_Final_Project
+22
+23   /*************************************************************************/
+24   /* ODS HTML SETUP                                                        */
+25   /*************************************************************************/
+26
+27   ods escapechar='^';
+28
+29   ods html path="\\net.ucf.edu\cst\userfolderslabs\li302647\Desktop\HIM6464_Final_Project"
+30    file="Final_Project.html"
+31    style=htmlblue;
+NOTE: Writing HTML Body file: Final_Project.html
+32
+33   ods graphics on;
+34
+35   title;
+36   footnote;
+37
+38   /*************************************************************************/
+39   /* PROJECT TITLE                                                         */
+40   /*************************************************************************/
+41
+42   ods text="^{style[fontweight=bold fontsize=18pt]
+43   Breast Cancer Screening and Annual Wellness Visits}";
+44
+45   ods text="^{style[fontsize=12pt]
+46   Evidence-Based Quality Improvement Analytics Project}";
+47
+48   ods text="^{style[fontsize=11pt]
+49   HIM 6464C Final Project}";
+50
+51   ods text="^{style[fontsize=11pt]
+52   Chi Vo, Hannah Retamero Cid, Lindsey Long}";
+53
+54
+55   /*************************************************************************/
+56   /* PART 1: RESEARCH QUESTION                                             */
+57   /*************************************************************************/
+58
+59   ods text="^{style[fontweight=bold fontsize=14pt]
+60   Part 1: Research Question}";
+61
+62   ods text="
+63   Among patients eligible for breast cancer screening, is completing
+64   an annual wellness visit associated with higher odds of being
+65   up-to-date on breast cancer screening after adjusting for age,
+66   insurance type, and rural or urban residence?
+67   ";
+68
+69   ods text="^{style[fontweight=bold fontsize=12pt]
+70   Hypothesis}";
+71
+72   ods text="
+73   Patients who complete an annual wellness visit will have higher
+74   odds of being up-to-date on breast cancer screening compared with
+75   patients who do not complete an annual wellness visit, even after
+76   adjusting for age, insurance type, and rural or urban residence.
+77   ";
+78
+79
+80   /*************************************************************************/
+81   /* PART 2: SAS ANALYTICS                                                 */
+82   /*************************************************************************/
+83
+84   ods text="^{style[fontweight=bold fontsize=14pt]
+85   Part 2: SAS Analytics}";
+86
+87
+88   /*************************************************************************/
+89   /* DATA MANAGEMENT                                                       */
+90   /*************************************************************************/
+91
+92   ods text="^{style[fontweight=bold fontsize=12pt]
+93   Data Management and Preparation}";
+94
+95   /* Create working analysis dataset */
+96
+97   data bc_analysis;
+98       set final.bc;
+99
+100      label
+101          Age = "Patient Age"
+102          Annual_Wellness_Visit = "Annual Wellness Visit"
+103          Insurance = "Insurance Type"
+104          Rural_Urban = "Residence Location"
+105          Up_To_Date_Screening =
+106              "Up-to-Date Breast Cancer Screening";
+107  run;
+
+NOTE: There were 500 observations read from the data set FINAL.BC.
+NOTE: The data set WORK.BC_ANALYSIS has 500 observations and 22 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.04 seconds
+      cpu time            0.04 seconds
+
+
+108
+109
+110  /* Define categorical formats */
+111
+112  proc format;
+113
+114      value $ynfmt
+115          'Yes' = 'Yes'
+116          'No'  = 'No';
+NOTE: Format $YNFMT has been output.
+117
+118      value $rufmt
+119          'Rural' = 'Rural'
+120          'Urban' = 'Urban';
+NOTE: Format $RUFMT has been output.
+121
+122  run;
+
+NOTE: PROCEDURE FORMAT used (Total process time):
+      real time           0.04 seconds
+      cpu time            0.01 seconds
+
+
+123
+124
+125  /* Apply formats */
+126  data bc_analysis;
+127   set bc_analysis;
+128  run;
+
+NOTE: There were 500 observations read from the data set WORK.BC_ANALYSIS.
+NOTE: The data set WORK.BC_ANALYSIS has 500 observations and 22 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.01 seconds
+      cpu time            0.01 seconds
+
+
+129
+130
+131  /* Review dataset */
+132
+133  title "Data Management: Variable Review";
+134
+135  proc contents data=bc_analysis;
+136  run;
+
+NOTE: PROCEDURE CONTENTS used (Total process time):
+      real time           0.05 seconds
+      cpu time            0.03 seconds
+
+
+137
+138
+139  /* Check missing values */
+140
+141  title "Data Quality: Missing Value Assessment";
+142
+143  proc means data=bc_analysis n nmiss;
+144      var Age;
+145  run;
+
+NOTE: There were 500 observations read from the data set WORK.BC_ANALYSIS.
+NOTE: PROCEDURE MEANS used (Total process time):
+      real time           0.03 seconds
+      cpu time            0.04 seconds
+
+
+146
+147  proc freq data=bc_analysis;
+148      tables
+149          Annual_Wellness_Visit
+150          Insurance
+151          Rural_Urban
+152          Up_To_Date_Screening
+153          / missing;
+154  run;
+
+NOTE: There were 500 observations read from the data set WORK.BC_ANALYSIS.
+NOTE: PROCEDURE FREQ used (Total process time):
+      real time           0.02 seconds
+      cpu time            0.04 seconds
+
+
+155
+156
+157  /* Interpretation */
+158
+159  ods text="^{style[fontweight=bold fontsize=12pt]
+160  Data Management Interpretation}";
+161
+162  ods text="
+163  The dataset was reviewed to confirm the variable names,
+164  data types, and formats. A separate analysis dataset
+165  was created to keep the original data unchanged.
+166  ";
+167
+168  ods text="
+169  Variable labels and formats were applied to make the
+170  results easier to understand. The main variables were
+171  annual wellness visit status, breast cancer screening
+172  status, age, insurance type, and rural or urban residence.
+173  ";
+174
+175  ods text="
+176  The dataset was also checked for missing values.
+177  The existing categories were appropriate for the planned
+178  analysis, so no additional recoding was needed.
+179  ";
+180
+181
+182  /*************************************************************************/
+183  /* TABLE 1: DESCRIPTIVE ANALYSIS                                         */
+184  /*************************************************************************/
+185
+186  ods text="^{style[fontweight=bold fontsize=14pt]
+187  Descriptive Analysis}";
+188
+189  title "Table 1. Characteristics of the Study Population";
+190
+191  /* Age statistics */
+192
+193  proc means data=bc_analysis
+194      n mean std min max maxdec=1;
+195
+196      var Age;
+197
+198  run;
+
+NOTE: There were 500 observations read from the data set WORK.BC_ANALYSIS.
+NOTE: PROCEDURE MEANS used (Total process time):
+      real time           0.02 seconds
+      cpu time            0.01 seconds
+
+
+199
+200
+201  /* Categorical characteristics */
+202
+203  proc freq data=bc_analysis;
+204
+205      tables
+206          Annual_Wellness_Visit
+207          Insurance
+208          Rural_Urban
+209          Up_To_Date_Screening;
+210
+211  run;
+
+NOTE: There were 500 observations read from the data set WORK.BC_ANALYSIS.
+NOTE: PROCEDURE FREQ used (Total process time):
+      real time           0.02 seconds
+      cpu time            0.03 seconds
+
+
+212
+213
+214  /* Interpretation */
+215
+216  ods text="^{style[fontweight=bold fontsize=12pt]
+217  Interpretation of Table 1}";
+218
+219  ods text="
+220  Table 1 describes the patients included in the study.
+221  A total of 500 patients were included, with an average
+222  age of 57.8 years.
+223  ";
+224
+225  ods text="
+226  Most patients completed an annual wellness visit (68.8%)
+227  and lived in urban areas (66.0%). Commercial insurance
+228  was the most common insurance type (49.2%).
+229  ";
+230
+231  ods text="
+232  Overall, 76.4% of patients were up-to-date on breast
+233  cancer screening. These results give us a better
+234  understanding of the study population before examining
+235  the relationship between wellness visits and screening.
+236  ";
+237
+238
+239  /*************************************************************************/
+240  /* TABLE 2: RESEARCH QUESTION                                            */
+241  /*************************************************************************/
+242
+243  title "Table 2. Breast Cancer Screening Status by Annual Wellness Visit";
+244
+245  proc freq data=bc_analysis;
+246
+247      tables
+248          Annual_Wellness_Visit*Up_To_Date_Screening
+249          / chisq;
+250
+251  run;
+
+NOTE: There were 500 observations read from the data set WORK.BC_ANALYSIS.
+NOTE: PROCEDURE FREQ used (Total process time):
+      real time           0.04 seconds
+      cpu time            0.04 seconds
+
+
+252
+253
+254  /* Interpretation */
+255
+256  ods text="^{style[fontweight=bold fontsize=12pt]
+257  Interpretation of Table 2}";
+258
+259  ods text="
+260  Table 2 compares breast cancer screening status between
+261  patients who completed an annual wellness visit and
+262  those who did not.
+263  ";
+264
+265  ods text="
+266  Among patients who completed an annual wellness visit,
+267  78.8% were up-to-date on breast cancer screening,
+268  compared with 71.2% of patients who did not complete
+269  an annual wellness visit.
+270  ";
+271
+272  ods text="
+273  Although the screening percentage was higher among
+274  patients who completed a wellness visit, the chi-square
+275  test was not statistically significant (p = 0.063).
+276  ";
+277
+278  ods text="
+279  This suggests a possible relationship between annual
+280  wellness visits and screening status, but additional
+281  analysis is needed to account for other patient factors.
+282  ";
+283
+284
+285  /*************************************************************************/
+286  /* FIGURE 1                                                              */
+287  /*************************************************************************/
+288
+289  title "Figure 1. Breast Cancer Screening Status by Annual Wellness Visit";
+290
+291  proc sgplot data=bc_analysis;
+292
+293      vbar Annual_Wellness_Visit /
+294          group=Up_To_Date_Screening
+295          groupdisplay=cluster
+296          stat=percent
+297          datalabel;
+298
+299      xaxis label="Annual Wellness Visit";
+300
+301      yaxis label="Percentage of Patients";
+302
+303      keylegend / title="Screening Status";
+304
+305  run;
+
+NOTE: PROCEDURE SGPLOT used (Total process time):
+      real time           0.35 seconds
+      cpu time            0.17 seconds
+
+NOTE: There were 500 observations read from the data set WORK.BC_ANALYSIS.
+
+306
+307
+308  /* Interpretation */
+309
+310  ods text="^{style[fontweight=bold fontsize=12pt]
+311  Interpretation of Figure 1}";
+312
+313  ods text="
+314  Figure 1 shows the distribution of breast cancer
+315  screening status among patients who completed an
+316  annual wellness visit and those who did not.
+317  ";
+318
+319  ods text="
+320  The results in Table 2 show that patients who completed
+321  a wellness visit had a higher rate of up-to-date screening.
+322  This suggests that wellness visits may provide an
+323  opportunity for healthcare providers to discuss
+324  preventive care and encourage recommended screenings.
+325  ";
+326
+327
+328  /*************************************************************************/
+329  /* FIGURE 2                                                              */
+330  /*************************************************************************/
+331
+332  title "Figure 2. Breast Cancer Screening Status by Rural Versus Urban Residence";
+333
+334  proc sgplot data=bc_analysis;
+335
+336      vbar Rural_Urban /
+337          group=Up_To_Date_Screening
+338          groupdisplay=cluster
+339          stat=percent
+340          datalabel;
+341
+342      xaxis label="Residence Location";
+343
+344      yaxis label="Percentage of Patients";
+345
+346      keylegend / title="Screening Status";
+347
+348  run;
+
+NOTE: PROCEDURE SGPLOT used (Total process time):
+      real time           0.17 seconds
+      cpu time            0.09 seconds
+
+NOTE: There were 500 observations read from the data set WORK.BC_ANALYSIS.
+
+349
+350
+351  /* Interpretation */
+352
+353  ods text="^{style[fontweight=bold fontsize=12pt]
+354  Interpretation of Figure 2}";
+355
+356  ods text="
+357  Figure 2 compares breast cancer screening status
+358  between patients living in rural and urban areas.
+359  ";
+360
+361  ods text="
+362  Patients living in urban areas appeared more likely
+363  to be up-to-date on screening than patients living
+364  in rural areas.
+365  ";
+366
+367  ods text="
+368  This difference is important because patients in
+369  rural communities may face challenges related to
+370  transportation, appointment availability, or access
+371  to screening facilities.
+372  ";
+373
+374  ods text="
+375  Although these possible barriers were not directly
+376  measured in this analysis, the results suggest that
+377  geographic differences deserve further attention.
+378  ";
+379
+380
+381  /*************************************************************************/
+382  /* TABLE 3: CRUDE LOGISTIC REGRESSION                                    */
+383  /*************************************************************************/
+384
+385  title "Table 3. Crude Logistic Regression: Annual Wellness Visits and Screening Status";
+386
+387  proc logistic data=bc_analysis descending;
+388
+389      class
+390          Annual_Wellness_Visit (ref='No')
+391          / param=ref;
+392
+393      model Up_To_Date_Screening =
+394          Annual_Wellness_Visit
+395          / clodds=wald;
+396
+397  run;
+
+NOTE: PROC LOGISTIC is modeling the probability that Up_To_Date_Screening='Yes'.
+NOTE: Convergence criterion (GCONV=1E-8) satisfied.
+NOTE: There were 500 observations read from the data set WORK.BC_ANALYSIS.
+NOTE: PROCEDURE LOGISTIC used (Total process time):
+      real time           0.25 seconds
+      cpu time            0.09 seconds
+
+
+398
+399
+400  /* Interpretation */
+401
+402  ods text="^{style[fontweight=bold fontsize=12pt]
+403  Interpretation of the Crude Logistic Regression}";
+404
+405  ods text="
+406  The crude logistic regression examined the relationship
+407  between annual wellness visits and breast cancer screening
+408  without adjusting for other patient characteristics.
+409  ";
+410
+411  ods text="
+412  Patients who completed an annual wellness visit had
+413  1.51 times the odds of being up-to-date on breast
+414  cancer screening compared with those who did not
+415  complete a wellness visit.
+416  ";
+417
+418  ods text="
+419  The odds ratio was 1.51, with a 95% confidence interval
+420  of 0.98 to 2.32 and a p-value of 0.0637.
+421  ";
+422
+423  ods text="
+424  Although the association was positive, it was not
+425  statistically significant at the 0.05 level.
+426  This made it important to examine whether the
+427  relationship changed after adjusting for other factors.
+428  ";
+429
+430
+431  /*************************************************************************/
+432  /* TABLE 4: ADJUSTED LOGISTIC REGRESSION                                 */
+433  /*************************************************************************/
+434
+435  title "Table 4. Adjusted Logistic Regression: Breast Cancer Screening Status";
+436
+437  proc logistic data=bc_analysis descending;
+438
+439      class
+440          Annual_Wellness_Visit (ref='No')
+441          Insurance (ref='Commercial')
+442          Rural_Urban (ref='Urban')
+443          / param=ref;
+444
+445      model Up_To_Date_Screening =
+446          Annual_Wellness_Visit
+447          Age
+448          Insurance
+449          Rural_Urban
+450          / clodds=wald;
+451
+452  run;
+
+NOTE: PROC LOGISTIC is modeling the probability that Up_To_Date_Screening='Yes'.
+NOTE: Convergence criterion (GCONV=1E-8) satisfied.
+NOTE: There were 500 observations read from the data set WORK.BC_ANALYSIS.
+NOTE: PROCEDURE LOGISTIC used (Total process time):
+      real time           0.22 seconds
+      cpu time            0.10 seconds
+
+
+453
+454
+455  /* Interpretation */
+456
+457  ods text="^{style[fontweight=bold fontsize=12pt]
+458  Interpretation of the Adjusted Logistic Regression}";
+459
+460  ods text="
+461  The adjusted logistic regression examined whether
+462  annual wellness visits were associated with being
+463  up-to-date on breast cancer screening after accounting
+464  for age, insurance type, and rural or urban residence.
+465  ";
+466
+467  ods text="
+468  After adjustment, patients who completed an annual
+469  wellness visit had 1.55 times the odds of being
+470  up-to-date on breast cancer screening compared with
+471  patients who did not complete a wellness visit.
+472  ";
+473
+474  ods text="
+475  The adjusted odds ratio was 1.55, with a 95% confidence
+476  interval of 1.00 to 2.41 and a p-value of 0.0498.
+477  This result was statistically significant, although
+478  it was very close to the 0.05 cutoff.
+479  ";
+480
+481  ods text="
+482  Age and insurance type were not statistically
+483  significant predictors in this model.
+484  ";
+485
+486  ods text="
+487  However, patients living in rural areas had lower
+488  odds of being up-to-date on screening compared with
+489  urban patients (OR = 0.60, 95% CI: 0.39 to 0.92,
+490  p = 0.0189).
+491  ";
+492
+493  ods text="
+494  These findings suggest that annual wellness visits
+495  are positively associated with breast cancer screening
+496  status. They also highlight the importance of looking
+497  at geographic differences when planning improvements
+498  in preventive care.
+499  ";
+500
+501  /*************************************************************************/
+502  /* PART 3: EHR DATA VALIDITY ASSESSMENT                                  */
+503  /*************************************************************************/
+504
+505  title;
+506  footnote;
+507
+508  ods text="^{style[fontweight=bold fontsize=14pt]
+509  Part 3: EHR Data Validity Assessment}";
+510
+511  ods text="
+512  Although EHR data are valuable for evaluating breast cancer
+513  screening performance, the accuracy and completeness of these
+514  records can affect how reliable our findings are. Variables
+515  such as patient ID and age are likely to be recorded accurately
+516  because they are routinely collected during patient registration.
+517  However, information such as insurance coverage, residential
+518  location, annual wellness visit completion, screening status,
+519  and follow-up care may be outdated, incomplete, or
+520  inconsistently documented. For example, patients who receive
+521  wellness visits, mammograms, or follow-up care outside the
+522  healthcare system may be incorrectly classified as not having
+523  completed these services.
+524  ";
+525
+526  ods text="
+527  This could introduce bias and affect the relationship we
+528  observed between annual wellness visits and breast cancer
+529  screening. Although our adjusted analysis found a statistically
+530  significant association, incomplete documentation could
+531  influence the results. The dataset also does not include
+532  important details such as exact screening dates, mammography
+533  results, family history of breast cancer, transportation
+534  barriers, or reasons for missed screenings. Having this
+535  information would help us better understand the factors
+536  contributing to screening differences.
+537  ";
+538
+539  ods text="
+540  Missing mammography records from outside the healthcare
+541  system can affect both organizational quality reports and
+542  patient care. If a patient completed a mammogram at another
+543  facility but the record is unavailable in the EHR, the
+544  organization may incorrectly classify that patient as overdue.
+545  This could make reported screening rates appear lower than
+546  they actually are.
+547  ";
+548
+549  ods text="
+550  Without access to previous mammograms, providers may also
+551  have difficulty determining whether imaging findings are
+552  new or have remained unchanged over time. This could lead
+553  to additional callbacks, unnecessary imaging studies,
+554  higher healthcare costs, and increased patient anxiety.
+555  More importantly, missing records or inaccurate reporting
+556  of abnormal findings could delay follow-up care, diagnosis,
+557  and treatment.
+558  ";
+559
+560  ods text="
+561  The Harvard EHR case study demonstrates how problems with
+562  automated reporting and communication of abnormal imaging
+563  findings can contribute to delayed diagnosis and patient
+564  harm. This example shows why accurate documentation and
+565  reliable follow-up processes are essential for patient safety.
+566  ";
+567
+568  ods text="
+569  Overall, our findings should be interpreted with caution.
+570  Some differences in reported screening rates may reflect
+571  gaps in EHR documentation rather than actual differences
+572  in screening behavior. Improving interoperability, regularly
+573  validating EHR data, and strengthening follow-up tracking
+574  could help the organization produce more accurate quality
+575  reports while reducing potential risks to patients.
+576  ";
+577  /*************************************************************************/
+578  /* PART 4: EXECUTIVE RECOMMENDATION                                      */
+579  /*************************************************************************/
+580
+581  title;
+582  footnote;
+583
+584  ods text="^{style[fontweight=bold fontsize=14pt]
+585  Part 4: Executive Recommendation}";
+586
+587
+588  /*************************************************************************/
+589  /* SUMMARY OF FINDINGS                                                   */
+590  /*************************************************************************/
+591
+592  ods text="^{style[fontweight=bold fontsize=12pt]
+593  Summary of Findings}";
+594
+595  ods text="
+596  Breast cancer screening is an important quality improvement
+597  priority because screening rates remain below organizational
+598  targets and vary across patient populations. Sprague et al.
+599  (2021) discussed barriers that rural patients may face when
+600  accessing breast cancer screening, including limited access
+601  to healthcare providers. The Harvard EHR case study also
+602  demonstrated how reporting errors can contribute to delayed
+603  diagnosis and patient harm.
+604  ";
+605
+606  ods text="
+607  Our consulting team was asked to evaluate breast cancer
+608  screening performance, identify potential disparities,
+609  and recommend strategies to improve healthcare quality
+610  and patient safety.
+611  ";
+612
+613  ods text="
+614  Our research examined whether patients who completed an
+615  annual wellness visit had higher odds of being up-to-date
+616  on breast cancer screening after adjusting for age,
+617  insurance type, and rural or urban residence.
+618  ";
+619
+620  ods text="
+621  Of the 500 patients included in our analysis, 76.4%
+622  were up-to-date on breast cancer screening. Patients
+623  who completed an annual wellness visit had a higher
+624  screening rate (78.8%) than those who did not (71.2%).
+625  ";
+626
+627  ods text="
+628  After adjusting for other variables, patients who
+629  completed a wellness visit had approximately 55.3%
+630  higher odds of being up-to-date on screening
+631  (OR = 1.553, p = 0.0498).
+632  ";
+633
+634  ods text="
+635  We also found that rural patients had approximately
+636  40.3% lower odds of being up-to-date on screening
+637  compared with urban patients (OR = 0.597, p = 0.0189).
+638  Age and insurance type were not statistically significant.
+639  ";
+640
+641  ods text="
+642  Although these findings suggest that annual wellness
+643  visits may provide an opportunity to encourage screening,
+644  some limitations should be considered. Patients may
+645  have received screening or follow-up care outside the
+646  healthcare system without that information being
+647  documented in the EHR.
+648  ";
+649
+650  ods text="
+651  As a result, reported screening rates may not fully
+652  reflect actual screening completion. The association
+653  between annual wellness visits and screening was also
+654  close to the statistical significance threshold.
+655  Therefore, we cannot conclude that completing a
+656  wellness visit directly causes better screening outcomes.
+657  ";
+658
+659
+660  /*************************************************************************/
+661  /* RECOMMENDED INTERVENTIONS                                             */
+662  /*************************************************************************/
+663
+664  ods text="^{style[fontweight=bold fontsize=12pt]
+665  Recommended Interventions}";
+666
+667
+668  /* Intervention 1 */
+669
+670  ods text="^{style[fontweight=bold]
+671  1. Implement Automated Preventive Care Reminders}";
+672
+673  ods text="
+674  The organization should use its EHR system to identify
+675  patients who are overdue for annual wellness visits
+676  or breast cancer screening and send reminders through
+677  text messages, phone calls, or patient portals.
+678  ";
+679
+680  ods text="
+681  Our findings showed that patients who completed an
+682  annual wellness visit had higher odds of being
+683  up-to-date on breast cancer screening. The Community
+684  Preventive Services Task Force also recommends patient
+685  reminders as an effective strategy for increasing
+686  breast cancer screening participation.
+687  ";
+688
+689  ods text="
+690  This intervention could encourage patients to stay
+691  current with preventive care and reduce missed
+692  screening opportunities.
+693  ";
+694
+695
+696  /* Intervention 2 */
+697
+698  ods text="^{style[fontweight=bold]
+699  2. Incorporate Breast Cancer Screening Assessments
+700  Into Annual Wellness Visits}";
+701
+702  ods text="
+703  Annual wellness visits provide an opportunity for
+704  healthcare providers to review screening history,
+705  discuss patient concerns, and recommend mammograms
+706  when needed.
+707  ";
+708
+709  ods text="
+710  Our analysis showed that 78.8% of patients who
+711  completed a wellness visit were up-to-date on
+712  screening, compared with 71.2% of patients who
+713  did not complete a wellness visit.
+714  ";
+715
+716  ods text="
+717  Sprague et al. (2021) also discussed the importance
+718  of primary care access in breast cancer screening.
+719  Making screening assessments a routine part of
+720  wellness visits could help identify overdue patients
+721  and improve coordination between primary care
+722  providers and imaging departments.
+723  ";
+724
+725
+726  /* Intervention 3 */
+727
+728  ods text="^{style[fontweight=bold]
+729  3. Provide Patient Navigation Services
+730  for Rural Populations}";
+731
+732  ods text="
+733  Our analysis found that rural patients had approximately
+734  40.3% lower adjusted odds of being up-to-date on
+735  breast cancer screening compared with urban patients.
+736  ";
+737
+738  ods text="
+739  As discussed by Sprague et al. (2021), patients
+740  living in rural areas may face additional challenges
+741  when accessing healthcare services.
+742  ";
+743
+744  ods text="
+745  The organization should consider providing patient
+746  navigation services to assist with scheduling
+747  mammograms, arranging transportation, addressing
+748  insurance concerns, and completing follow-up care.
+749  ";
+750
+751  ods text="
+752  This approach could improve access to preventive
+753  services and help reduce screening disparities
+754  between rural and urban populations.
+755  ";
+756
+757
+758  /*************************************************************************/
+759  /* DATA INFRASTRUCTURE RECOMMENDATIONS                                   */
+760  /*************************************************************************/
+761
+762  ods text="^{style[fontweight=bold fontsize=12pt]
+763  Data Infrastructure Recommendations}";
+764
+765
+766  /* Recommendation 1 */
+767
+768  ods text="^{style[fontweight=bold]
+769  1. Improve EHR Interoperability and Data Validation}";
+770
+771  ods text="
+772  The organization should strengthen its Health
+773  Information Exchange capabilities so providers
+774  can access mammography records and preventive
+775  care information from outside healthcare facilities.
+776  ";
+777
+778  ods text="
+779  Regular data quality assessments should also
+780  be conducted to identify missing records,
+781  outdated information, and inconsistencies
+782  in screening status.
+783  ";
+784
+785  ods text="
+786  Having more complete and accurate patient records
+787  could help reduce unnecessary imaging and allow
+788  leadership to better determine whether differences
+789  in screening rates reflect actual healthcare
+790  disparities or gaps in EHR documentation.
+791  ";
+792
+793
+794  /* Recommendation 2 */
+795
+796  ods text="^{style[fontweight=bold]
+797  2. Develop a Centralized Quality Monitoring Dashboard}";
+798
+799  ods text="
+800  The organization should develop a centralized
+801  dashboard that allows leadership to monitor
+802  breast cancer screening rates, annual wellness
+803  visit completion, missed screening opportunities,
+804  and follow-up care.
+805  ";
+806
+807  ods text="
+808  The dashboard should allow users to compare
+809  performance across clinics, insurance types,
+810  and rural and urban populations.
+811  ";
+812
+813  ods text="
+814  Since our findings showed lower screening odds
+815  among rural patients, this information could
+816  help leadership identify populations that need
+817  additional support and allocate resources
+818  more effectively.
+819  ";
+820
+821  ods text="
+822  Automated alerts and follow-up tracking should
+823  also be incorporated to ensure abnormal imaging
+824  results are addressed in a timely manner.
+825  ";
+826
+827  ods text="
+828  This would support better decision-making,
+829  improve care coordination, and reduce potential
+830  risks to patient safety.
+831  ";
+832
+833
+834  /*************************************************************************/
+835  /* MEASURING SUCCESS                                                     */
+836  /*************************************************************************/
+837
+838  ods text="^{style[fontweight=bold fontsize=12pt]
+839  Measuring Success Over the Next Year}";
+840
+841
+842  /* Metric 1 */
+843
+844  ods text="^{style[fontweight=bold]
+845  Metric 1: Breast Cancer Screening Completion Rate}";
+846
+847  ods text="
+848  Why it matters:
+849  Overall screening completion is the organization's
+850  primary quality improvement goal. Our analysis found
+851  that 76.4% of eligible patients were up-to-date
+852  on screening, indicating room for improvement.
+853  ";
+854
+855  ods text="
+856  Desired direction: Increase.
+857  ";
+858
+859
+860  /* Metric 2 */
+861
+862  ods text="^{style[fontweight=bold]
+863  Metric 2: Rural Breast Cancer Screening Rate}";
+864
+865  ods text="
+866  Why it matters:
+867  Rural patients had approximately 40.3% lower
+868  adjusted odds of being up-to-date on screening
+869  compared with urban patients.
+870  ";
+871
+872  ods text="
+873  Tracking this metric will help determine whether
+874  patient navigation and outreach efforts are
+875  reducing geographic screening disparities.
+876  ";
+877
+878  ods text="
+879  Desired direction: Increase.
+880  ";
+881
+882
+883  /* Metric 3 */
+884
+885  ods text="^{style[fontweight=bold]
+886  Metric 3: Abnormal Screening Follow-Up Completion Rate}";
+887
+888  ods text="
+889  Why it matters:
+890  The Harvard EHR case study demonstrated how
+891  missed or delayed follow-up can contribute
+892  to patient harm.
+893  ";
+894
+895  ods text="
+896  Monitoring timely completion of recommended
+897  follow-up after abnormal findings can help
+898  improve patient safety, strengthen care
+899  coordination, and identify gaps in data
+900  exchange or communication processes.
+901  ";
+902
+903  ods text="
+904  Desired direction: Increase.
+905  ";
+906
+907
+908  /*************************************************************************/
+909  /* FINAL EXECUTIVE RECOMMENDATION                                        */
+910  /*************************************************************************/
+911
+912  ods text="^{style[fontweight=bold fontsize=12pt]
+913  Final Executive Recommendation}";
+914
+915  ods text="
+916  Based on our findings, we recommend that the
+917  organization strengthen preventive care outreach,
+918  incorporate breast cancer screening assessments
+919  into annual wellness visits, and expand patient
+920  navigation services for rural populations. According to the reading,
+921  research has also shown that rural patients face barriers such
+922  as limited access to healthcare providers, transportation
+923  challenges, and longer travel distances, which can negatively
+924  affect breast cancer outcomes (Sprague et al., 2021).
+925  ";
+926
+927  ods text="
+928  At the same time, improving EHR interoperability
+929  and implementing a centralized quality monitoring
+930  dashboard would help leadership track screening
+931  performance more accurately and identify patients
+932  who may need additional support.
+933  ";
+934
+935  ods text="
+936  These strategies should be evaluated over the
+937  next year using screening completion rates,
+938  rural screening performance, and timely
+939  follow-up after abnormal findings.
+940  ";
+941
+942  ods text="
+943  By implementing these improvements and monitoring
+944  screening and follow-up rates over the next year,
+945  the organization can evaluate their effectiveness
+946  and make adjustments as needed. Investing in these
+947  initiatives would support earlier detection, improve
+948  care coordination, reduce healthcare disparities,
+949  and strengthen the overall quality and safety of
+950  patient care. Overall, our recommendations focus on improving
+951  screening participation while also strengthening
+952  the accuracy of healthcare data and protecting
+953  patient safety.
+954  ";
+955  /*************************************************************************/
+956  /* PART 5: AI EVALUATION                                                 */
+957  /*************************************************************************/
+958
+959  title;
+960  footnote;
+961
+962  ods text="^{style[fontweight=bold fontsize=14pt]Part 5: AI Evaluation}";
+963
+964  ods text="
+965  For this project, we used Microsoft Copilot to help organize
+966  our SAS analysis and improve the clarity of our report.
+967  We selected Copilot because it was accessible, easy to use,
+968  and helpful for explaining technical information in a way
+969  that was easier to understand. Compared with other AI
+970  platforms discussed in class, such as ChatGPT and Claude,
+971  Copilot seemed like a practical option for supporting
+972  our SAS programming and healthcare informatics project.
+973  ";
+974
+975  ods text="
+976  One of the things Copilot did well was helping us understand
+977  how to organize the SAS code, create descriptive tables,
+978  generate graphs, and run logistic regression models.
+979  It was also useful when interpreting odds ratios,
+980  confidence intervals, and p-values. This helped us
+981  connect the statistical results to our research question
+982  and explain the findings in a way that would be
+983  understandable to healthcare leadership.
+984  ";
+985
+986  ods text="
+987  However, we also noticed some limitations. Not every
+988  suggestion worked correctly the first time. For example,
+989  we experienced errors when trying to create the ODS HTML
+990  report in SAS OnDemand for Academics. Some formatting
+991  suggestions also caused problems with how the text
+992  appeared in the final output. We had to review the
+993  SAS log, identify the errors, and make adjustments.
+994  ";
+995
+996  ods text="
+997  Another important limitation was that Copilot could
+998  help interpret statistical results, but the information
+999  still needed to be verified against the actual SAS output.
+1000  We checked the odds ratios, confidence intervals,
+1001  p-values, and screening percentages to make sure
+1002  the interpretations matched our analysis.
+1003  ";
+1004
+1005  ods text="
+1006  We also had to review the recommendations to make
+1007  sure they were supported by the assigned readings
+1008  and appropriate for the Chief Quality Officer and
+1009  Quality Improvement Committee. AI can generate
+1010  useful suggestions, but it does not always have
+1011  the complete context of the organization or the
+1012  limitations of the available EHR data.
+1013  ";
+1014
+1015  ods text="
+1016  Overall, we found Copilot helpful as a learning and
+1017  writing tool, especially for understanding SAS
+1018  programming and organizing a professional report.
+1019  At the same time, this experience reminded us that
+1020  AI-generated information should not be accepted
+1021  without verification. We believe Copilot was useful
+1022  for developing an initial draft, but human review
+1023  was necessary to ensure the final recommendations
+1024  were accurate, realistic, and appropriate for
+1025  healthcare leadership.
+1026  ";
+1027
+1028  ods html close;
